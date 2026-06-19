@@ -501,14 +501,26 @@ function showCopyToast() {
       <i class="fas fa-briefcase section-icon"></i>
       Experience
     </h2>
+
+    <div class="experience-item">
+      <h3 class="company-name">Workday</h3>
+      <div class="job-title">Machine Learning Engineer</div>
+      <div class="job-period">
+        <span>Nov 2025 - Present</span>
+        <span class="current-badge">Current</span>
+      </div>
+      <div class="job-description">
+        <ul>
+          <li>Built end-to-end MLOps pipelines to streamline data, training, evaluation, and deployment on Kubeflow</li>
+          <li>Supported NLP models (multi-intent, retrieval, NER) to improve the Workday search experience</li>
+        </ul>
+      </div>
+    </div>
     
     <div class="experience-item">
       <h3 class="company-name">Toss Bank</h3>
       <div class="job-title">Machine Learning Engineer</div>
-      <div class="job-period">
-        <span>Oct 2023 - Present</span>
-        <span class="current-badge">Current</span>
-      </div>
+      <div class="job-period">Oct 2023 - Oct 2025</div>
       <div class="job-description">
         <ul>
           <li>Built Machine Learning Platform contributing to flexible model development and deployment</li>
