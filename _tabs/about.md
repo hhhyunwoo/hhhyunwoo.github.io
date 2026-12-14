@@ -513,6 +513,11 @@ function showCopyToast() {
         <ul>
           <li>Built end-to-end MLOps pipelines to streamline data, training, evaluation, and deployment on Kubeflow</li>
           <li>Supported NLP models (multi-intent, retrieval, NER) to improve the Workday search experience</li>
+          <li>Developing and operating large-scale machine learning systems for Workday Search and AI-powered assistants, with a focus on search relevance, intent recognition, LLM-powered agent integration, and end-to-end MLOps.</li>
+          <li>Conducted model tuning and troubleshooting for the production retrieval system responsible for intent recognition across 99% of Workday Search traffic. Trained and evaluated retrieval models using updated datasets and ML pipelines, with the goal of maintaining or improving existing production model performance. The system handles 3.5M+ daily requests.</li>
+          <li>Built and enhanced end-to-end MLOps pipelines on Kubeflow, covering data preparation, model training, evaluation, and deployment for NLP models, including multi-intent classification, multilingual classification, retrieval and reranking, and Named Entity Recognition (NER).</li>
+          <li>Contributed to the development of Search Insights, a search analytics solution that enables enterprise administrators to understand how users interact with Workday Search within their tenants. Leveraged ML-based intent classification and data de-identification through an AWS-based data processing platform utilizing CloudFormation, Step Functions, Glue, Redshift, and Athena.</li>
+          <li>Worked on the migration of customer search data de-identification pipelines from Kubeflow-based batch workflows to an AWS-based data platform leveraging Apache Spark. The migration aimed to address existing throughput limitations, incomplete data processing, and dependencies on Kubeflow infrastructure, supporting the use of de-identified search data for downstream model development, including Named Entity Recognition (NER) and intent classification.</li>
         </ul>
       </div>
     </div>
