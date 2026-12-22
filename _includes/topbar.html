@@ -97,7 +97,7 @@ function googleTranslateElementInit() {
   const button = document.getElementById('blog-language-toggle');
   if (!container || !widget || !button) return;
   function translated() {
-    return document.cookie.split(';').some(cookie => /googtrans=(?:\/|%2F)ko(?:\/|%2F)en/i.test(cookie.trim())) || document.documentElement.classList.contains('translated-ltr');
+    return document.documentElement.classList.contains('translated-ltr');
   }
   function refresh() {
     const combo = widget.querySelector('select.goog-te-combo');
@@ -106,8 +106,21 @@ function googleTranslateElementInit() {
     button.setAttribute('aria-label', translated() ? 'Show original text' : 'Translate to English');
     button.setAttribute('aria-pressed', String(translated()));
   }
+  function bannerAction(suffix) {
+    for (const frame of document.querySelectorAll('iframe.skiptranslate')) {
+      try {
+        const action = frame.contentDocument && frame.contentDocument.querySelector('button[id$=".' + suffix + '"]');
+        if (action && action.getClientRects().length && !action.disabled) {
+          action.click();
+          return true;
+        }
+      } catch (error) { /* The native widget is available as a fallback. */ }
+    }
+    return false;
+  }
   button.addEventListener('click', function () {
     if (translated()) {
+      if (bannerAction('restore')) return;
       const expired = 'googtrans=; Max-Age=0; path=/';
       document.cookie = expired;
       document.cookie = expired + '; domain=' + location.hostname;
@@ -115,6 +128,7 @@ function googleTranslateElementInit() {
       location.reload();
       return;
     }
+    if (bannerAction('confirm')) return;
     const combo = widget.querySelector('select.goog-te-combo');
     if (!combo) { container.classList.remove('ready'); return; }
     combo.value = 'en';
