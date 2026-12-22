@@ -59,7 +59,17 @@
     </div>
 
     <!-- Google Translate Widget -->
-    <div id="google_translate_element"></div>
+    <div id="blog-language" class="notranslate" translate="no" style="margin-left:auto; margin-right:.6rem; display:flex; align-items:center; gap:.35rem;">
+      <button id="blog-language-toggle" type="button" aria-label="Translate to English" aria-pressed="false" style="font:inherit; font-size:.78rem; white-space:nowrap; background:transparent; color:inherit; border:1px solid #aab2bf; border-radius:5px; padding:.3rem .5rem;">EN</button>
+      <div id="google_translate_element"></div>
+    </div>
+    <style>
+      #blog-language #google_translate_element { margin:0; }
+      #blog-language.ready #google_translate_element select { position:absolute; width:1px; height:1px; opacity:0; pointer-events:none; }
+      #blog-language #google_translate_element .goog-te-gadget { font-size:.65rem !important; }
+      #blog-language #google_translate_element .goog-logo-link { display:inline !important; }
+      @media(max-width:576px) { #blog-language { margin-right:.25rem !important; } #blog-language #google_translate_element .goog-te-gadget { font-size:.55rem !important; } }
+    </style>
 
     <i id="search-trigger" class="fas fa-search fa-fw"></i>
     <span id="search-wrapper" class="align-items-center">
@@ -78,10 +88,41 @@
 function googleTranslateElementInit() {
   new google.translate.TranslateElement({
     pageLanguage: 'ko',
-    includedLanguages: 'en,ko,zh-CN,es',
-    layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+    includedLanguages: 'en',
+    layout: google.translate.TranslateElement.InlineLayout.HORIZONTAL,
     autoDisplay: false
   }, 'google_translate_element');
+  const container = document.getElementById('blog-language');
+  const widget = document.getElementById('google_translate_element');
+  const button = document.getElementById('blog-language-toggle');
+  if (!container || !widget || !button) return;
+  function translated() {
+    return document.cookie.split(';').some(cookie => /googtrans=(?:\/|%2F)ko(?:\/|%2F)en/i.test(cookie.trim())) || document.documentElement.classList.contains('translated-ltr');
+  }
+  function refresh() {
+    const combo = widget.querySelector('select.goog-te-combo');
+    container.classList.toggle('ready', Boolean(combo));
+    button.textContent = translated() ? '원문' : 'EN';
+    button.setAttribute('aria-label', translated() ? 'Show original text' : 'Translate to English');
+    button.setAttribute('aria-pressed', String(translated()));
+  }
+  button.addEventListener('click', function () {
+    if (translated()) {
+      const expired = 'googtrans=; Max-Age=0; path=/';
+      document.cookie = expired;
+      document.cookie = expired + '; domain=' + location.hostname;
+      document.cookie = expired + '; domain=.' + location.hostname;
+      location.reload();
+      return;
+    }
+    const combo = widget.querySelector('select.goog-te-combo');
+    if (!combo) { container.classList.remove('ready'); return; }
+    combo.value = 'en';
+    combo.dispatchEvent(new Event('change', { bubbles: true }));
+  });
+  new MutationObserver(refresh).observe(widget, {childList:true, subtree:true});
+  new MutationObserver(refresh).observe(document.documentElement, {attributes:true, attributeFilter:['class']});
+  refresh();
 }
 </script>
 <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
