@@ -1,70 +1,80 @@
 ---
 layout: page
-# The Posts page layout
 ---
-
-<div id="post-list">
-
-{% assign pinned_posts = site.posts | where: "pin", true %}
-{% assign regular_posts = site.posts | where_exp: "item", "item.pin != true" %}
-
-{% for post in pinned_posts %}
-  <div class="post-preview">
-    <h1>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    </h1>
-
-    <div class="post-content">
-      <p>{{ post.content | markdownify | strip_html | truncate: 200 }}</p>
-    </div>
-
-    <div class="post-meta">
-      <div>
-        <i class="far fa-calendar"></i>
-        {{ post.date | date: "%Y-%m-%d" }}
-        
-        <i class="far fa-clock"></i>
-        {% capture words %}{{ post.content | number_of_words }}{% endcapture %}
-        {% if words contains '-' %}
-          1 min read
-        {% else %}
-          {{ words | plus: 250 | divided_by: 250 | append: ' min read' }}
-        {% endif %}
-      </div>
-
-      <div class="pin">
-        <i class="fas fa-thumbtack"></i>
-        <span>Pinned</span>
-      </div>
-    </div>
+<style>
+#article-index { margin: 1rem 0 3rem; }
+#index-controls { display: flex; flex-wrap: wrap; gap: .7rem; align-items: center; margin: 0 0 1rem; }
+#index-controls input, #index-controls select { min-width: 0; padding: .65rem .8rem; border: 1px solid #aab2bf; border-radius: 6px; background: transparent; color: inherit; font: inherit; }
+#index-query { flex: 2 1 190px; }
+#index-category { flex: 1 1 150px; }
+#index-count { font-size: .9rem; opacity: .75; margin: 0 0 1rem; }
+#index-list { list-style: none; padding: 0; margin: 0; }
+#index-list .index-year { font-size: 1.15rem; font-weight: 600; margin: 1.5rem 0 .3rem; }
+#index-list .index-post { list-style: none; display: flex; align-items: baseline; gap: 1rem; padding: .65rem 0; margin: 0; border-bottom: 1px solid rgba(128,128,128,.23); }
+#index-list .index-title { font-size: 1rem; line-height: 1.4; overflow-wrap: anywhere; }
+#index-list .index-meta { font-size: .78rem; opacity: .8; margin-top: .2rem; }
+#index-list time { margin-left: auto; white-space: nowrap; font-size: .8rem; opacity: .8; }
+#index-controls[hidden], #index-list [hidden], #index-empty[hidden] { display: none !important; }
+@media(max-width: 480px) { #index-list .index-post { gap: .5rem; } #index-list time { font-size: .72rem; } }
+</style>
+<div id="article-index">
+  <div id="index-controls" hidden>
+    <input id="index-query" type="search" aria-label="Search posts by title" placeholder="Search posts..." autocomplete="off">
+    <select id="index-category" aria-label="Filter by category"><option value="">All categories</option></select>
   </div>
-{% endfor %}
-
-{% for post in regular_posts %}
-  <div class="post-preview">
-    <h1>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    </h1>
-
-    <div class="post-content">
-      <p>{{ post.content | markdownify | strip_html | truncate: 200 }}</p>
-    </div>
-
-    <div class="post-meta">
-      <div>
-        <i class="far fa-calendar"></i>
-        {{ post.date | date: "%Y-%m-%d" }}
-        
-        <i class="far fa-clock"></i>
-        {% capture words %}{{ post.content | number_of_words }}{% endcapture %}
-        {% if words contains '-' %}
-          1 min read
-        {% else %}
-          {{ words | plus: 250 | divided_by: 250 | append: ' min read' }}
-        {% endif %}
-      </div>
-    </div>
-  </div>
-{% endfor %}
-
-</div> <!-- #post-list -->
+  <p id="index-count" aria-live="polite">{{ site.posts.size }} posts</p>
+  <ul id="index-list">
+    {% assign last_year = '' %}
+    {% for post in site.posts %}
+      {% assign year = post.date | date: '%Y' %}
+      {% if year != last_year %}
+        <li class="index-year" data-year="{{ year }}">{{ year }}</li>
+        {% assign last_year = year %}
+      {% endif %}
+      <li class="index-post" data-year="{{ year }}" data-categories="{{ post.categories | join: '|' | escape }}">
+        <div>
+          <a class="index-title" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+          {% if post.categories.size > 0 or post.pin %}
+            <div class="index-meta">{{ post.categories | join: ' · ' | escape }}{% if post.pin %} · Pinned{% endif %}</div>
+          {% endif %}
+        </div>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %d' }}</time>
+      </li>
+    {% endfor %}
+  </ul>
+  <p id="index-empty" hidden>No matching posts.</p>
+</div>
+<script>
+(function () {
+  const root = document.getElementById('article-index');
+  if (!root) return;
+  const query = root.querySelector('#index-query');
+  const category = root.querySelector('#index-category');
+  const count = root.querySelector('#index-count');
+  const empty = root.querySelector('#index-empty');
+  const rows = Array.from(root.querySelectorAll('.index-post'));
+  const years = Array.from(root.querySelectorAll('.index-year'));
+  const categories = new Set();
+  rows.forEach(row => row.dataset.categories.split('|').filter(Boolean).forEach(item => categories.add(item)));
+  Array.from(categories).sort((a,b) => a.localeCompare(b)).forEach(item => {
+    const option = document.createElement('option'); option.value = item; option.textContent = item; category.appendChild(option);
+  });
+  function filter() {
+    const term = query.value.trim().toLocaleLowerCase();
+    const selected = category.value;
+    const visibleYears = new Set();
+    let visible = 0;
+    rows.forEach(row => {
+      const matches = (!selected || row.dataset.categories.split('|').includes(selected)) && (!term || (row.querySelector('.index-title').textContent + ' ' + row.dataset.categories).toLocaleLowerCase().includes(term));
+      row.hidden = !matches;
+      if (matches) { visible++; visibleYears.add(row.dataset.year); }
+    });
+    years.forEach(year => { year.hidden = !visibleYears.has(year.dataset.year); });
+    count.textContent = visible + ' of ' + rows.length + ' posts';
+    empty.hidden = visible !== 0;
+  }
+  query.addEventListener('input', filter);
+  category.addEventListener('change', filter);
+  root.querySelector('#index-controls').hidden = false;
+})();
+</script>
