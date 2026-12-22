@@ -23,12 +23,12 @@ title: Hans H. Kim # the main title
 tagline: Machine Learning Engineer <br> <br> Keep Blizt and Be Simple
 
 description: >- # used by seo meta and the atom feed
-  A minimal, portfolio, sidebar,
-  bootstrap Jekyll theme with responsive web design
-  and focuses on text presentation.
+  Hans H. Kim — Machine Learning Engineer based in Canada.
+  Writing about MLOps, Kubernetes, software engineering, and the experience of
+  pursuing a developer career overseas from Korea.
 
 # fill in the protocol & hostname for your site, e.g., 'https://username.github.io'
-url: "https://hhhyunwoo.github.io/"
+url: "https://hhhyunwoo.github.io"
 
 github:
   username: hhhyunwoo # change to your github username
