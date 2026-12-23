@@ -1,5 +1,6 @@
 ---
 title: About
+description: "Hans H. Kim is a Machine Learning Engineer in Canada. Explore his career in MLOps and software engineering and his experience finding a Canadian tech job from Korea."
 layout: about
 icon: fas fa-info-circle
 order: 5

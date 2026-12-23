@@ -4,11 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ page.title }} - {{ site.title }}</title>
-    <meta name="description" content="{{ page.description | default: site.description }}">
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
     
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }} RSS" href="{{ '/rss.xml' | absolute_url }}">
+
     <!-- SEO Meta Tags -->
     <meta property="og:title" content="{{ page.title }} - {{ site.title }}">
-    <meta property="og:description" content="{{ page.description | default: site.description }}">
+    <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
     <meta property="og:url" content="{{ page.url | absolute_url }}">
     <meta property="og:type" content="website">
     
@@ -101,7 +104,7 @@
 <body>
     <!-- Blog Navigation -->
     <nav class="blog-nav">
-        <a href="/posts/" class="blog-link">
+        <a href="{{ '/all-posts/' | relative_url }}" class="blog-link">
             <i class="fas fa-blog"></i>
             Blog Posts
         </a>
