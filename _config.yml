@@ -108,6 +108,10 @@ collections:
 
 defaults:
   - scope:
+      path: "naver86fe8dcc1d5d59676d8642a69043eb0c.html"
+    values:
+      sitemap: false # Keep the public verification file out of search discovery.
+  - scope:
       path: "" # An empty string here means all files in the project
       type: posts
     values:

@@ -5,8 +5,8 @@ date: 2023-06-14
 categories:
   - tech/infrastructure
 tags: [
-    NVIDIA,
-    GPU,
+    nvidia,
+    gpu,
     nvml,
     pynvml,
   ]
