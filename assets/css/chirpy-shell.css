@@ -15,6 +15,9 @@
 #panel-wrapper { margin-left: 0 !important; }
 #post-wrapper + #panel-wrapper .access { display: none; }
 #post-wrapper + #panel-wrapper #toc-wrapper { top: 5.5rem; }
+@media (min-width: 1200px) {
+  #post-wrapper { max-width: 75% !important; }
+}
 #topbar #blog-language { margin: 0 !important; }
 @media (max-width: 768px) {
   #topbar-wrapper { height: 6rem; }
