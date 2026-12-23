@@ -65,6 +65,7 @@
       <div id="google_translate_element"></div>
     </div>
     <style>
+      html.translated-ltr #topbar-wrapper.topbar-down { top:var(--blog-translate-offset, 40px) !important; }
       #blog-language #google_translate_element { margin:0; }
       #blog-language.ready #google_translate_element select { position:absolute; width:1px; height:1px; opacity:0; pointer-events:none; }
       #blog-language #google_translate_element .goog-te-gadget { font-size:.65rem !important; }
@@ -121,6 +122,8 @@
     button.setAttribute('aria-label', active ? 'Show original text' : 'Translate to English');
     button.setAttribute('aria-pressed', String(active));
     container.classList.toggle('ready', translated());
+    const bannerOffset = parseFloat(getComputedStyle(document.body).top) || 0;
+    document.documentElement.style.setProperty('--blog-translate-offset', bannerOffset + 'px');
     const combo = widget.querySelector('select.goog-te-combo');
     if (combo) combo.tabIndex = translated() ? -1 : 0;
   }
@@ -139,8 +142,15 @@
     const combo = widget.querySelector('select.goog-te-combo');
     if (requested && !translated() && combo && !attempted) {
       attempted = true;
-      combo.value = 'en';
-      combo.dispatchEvent(new Event('change', {bubbles: true}));
+      [600, 1600, 3500].forEach(function (delay) {
+        setTimeout(function () {
+          const readyCombo = widget.querySelector('select.goog-te-combo');
+          if (requested && !translated() && readyCombo) {
+            readyCombo.value = 'en';
+            readyCombo.dispatchEvent(new Event('change', {bubbles: true}));
+          }
+        }, delay);
+      });
     }
   }
   function startEnglish() {
@@ -153,6 +163,7 @@
     });
     new MutationObserver(update).observe(widget, {childList: true, subtree: true});
     new MutationObserver(update).observe(document.documentElement, {attributes: true, attributeFilter: ['class']});
+    new MutationObserver(update).observe(document.body, {attributes: true, attributeFilter: ['style']});
     window.googleTranslateElementInit = function () {
       new google.translate.TranslateElement({
         pageLanguage: 'ko',
