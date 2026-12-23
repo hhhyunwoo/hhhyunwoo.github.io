@@ -131,7 +131,6 @@
       status.textContent = '';
       clearTimeout(pendingTimer);
     } else if (seenTranslation) {
-      // The native Google banner can also restore the original page.
       seenTranslation = false;
       saveEnglish(false);
       clearTranslationCookie();
@@ -180,8 +179,6 @@
     if (requested || translated()) {
       saveEnglish(false);
       clearTranslationCookie();
-      // Reload original HTML without loading the Google widget. This avoids
-      // accessing its cross-origin banner or relying on its restore behavior.
       location.reload();
       return;
     }
