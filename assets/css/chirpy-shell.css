@@ -13,6 +13,8 @@
 #main > .row { padding-left: 0 !important; justify-content: center; }
 #main > div.row:first-child > div:nth-child(1), #main > div.row:first-child > div:nth-child(2) { margin-top: 0 !important; }
 #panel-wrapper { margin-left: 0 !important; }
+#post-wrapper + #panel-wrapper .access { display: none; }
+#post-wrapper + #panel-wrapper #toc-wrapper { top: 5.5rem; }
 #topbar #blog-language { margin: 0 !important; }
 @media (max-width: 768px) {
   #topbar-wrapper { height: 6rem; }
