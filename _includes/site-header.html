@@ -1,0 +1,9 @@
+{% assign nav_url = page.url %}
+<header class="site-header">
+  <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+  <nav aria-label="Main navigation">
+    <a href="{{ '/' | relative_url }}"{% if nav_url == '/' or nav_url == '/about/' %} aria-current="page"{% endif %}>Home</a>
+    <a href="{{ '/all-posts/' | relative_url }}"{% unless nav_url == '/' or nav_url == '/about/' or nav_url == '/book/' %} aria-current="page"{% endunless %}>Posts</a>
+    <a href="{{ '/book/' | relative_url }}"{% if nav_url == '/book/' %} aria-current="page"{% endif %}>Book</a>
+  </nav>
+</header>

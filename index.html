@@ -1,5 +1,176 @@
 ---
-layout: redirect
-redirect_url: /about/
-sitemap: false
+layout: about
+title: Home
+description: "Hans H. Kim is a Machine Learning Engineer in Canada. Explore his career in MLOps and software engineering and his experience finding a Canadian tech job from Korea."
 ---
+<main class="page home">
+<section class="intro"><div><h1>Hi, I'm Hans.</h1><p class="lead">Machine Learning Engineer based in Vancouver, Canada.</p><p>I build machine learning systems and infrastructure to bring AI into production.</p><div class="contact"><a href="mailto:hyunwoo.h.kim@gmail.com">Email</a><a href="https://github.com/hhhyunwoo">GitHub</a><a href="https://www.linkedin.com/in/hyunwoo-hans-kim/">LinkedIn</a><a href="https://bit.ly/3DOJRqp">Portfolio</a></div></div><img src="{{ '/assets/img/newyork_hw.jpeg' | relative_url }}" alt="Hans Kim" class="portrait"></section>
+<!-- About Me Section -->
+  <div class="section-card">
+    <h2 class="section-title">
+
+      About Me
+    </h2>
+    <p class="about-text">
+      I'm a software engineer who is curious about every new things. My motto is "Keep Blitz and Be Simple" - I always try to be simple and efficient in my approach to problem-solving.
+    </p>
+    <p class="about-text">
+      I specialize in <strong>MLOps platform development</strong>, <strong>DevOps engineering</strong>, and <strong>cloud-native technologies</strong>. With extensive experience in operating large-scale systems, I've successfully managed over 2000 GPUs and built robust, scalable infrastructure solutions.
+    </p>
+  </div>
+
+  <!-- Experience Section -->
+  <div class="section-card">
+    <h2 class="section-title">
+
+      Experience
+    </h2>
+
+    <div class="experience-item">
+      <h3 class="company-name">Workday</h3>
+      <div class="job-title">Machine Learning Engineer</div>
+      <div class="job-period">
+        <span>Nov 2025 - Present</span>
+        <span class="current-badge">Current</span>
+      </div>
+      <div class="job-description">
+        <ul>
+          <li>Built end-to-end MLOps pipelines to streamline data, training, evaluation, and deployment on Kubeflow</li>
+          <li>Supported NLP models (multi-intent, retrieval, NER) to improve the Workday search experience</li>
+          <li>Developing and operating large-scale machine learning systems for Workday Search and AI-powered assistants, with a focus on search relevance, intent recognition, LLM-powered agent integration, and end-to-end MLOps.</li>
+          <li>Conducted model tuning and troubleshooting for the production retrieval system responsible for intent recognition across 99% of Workday Search traffic. Trained and evaluated retrieval models using updated datasets and ML pipelines, with the goal of maintaining or improving existing production model performance. The system handles 3.5M+ daily requests.</li>
+          <li>Built and enhanced end-to-end MLOps pipelines on Kubeflow, covering data preparation, model training, evaluation, and deployment for NLP models, including multi-intent classification, multilingual classification, retrieval and reranking, and Named Entity Recognition (NER).</li>
+          <li>Contributed to the development of Search Insights, a search analytics solution that enables enterprise administrators to understand how users interact with Workday Search within their tenants. Leveraged ML-based intent classification and data de-identification through an AWS-based data processing platform utilizing CloudFormation, Step Functions, Glue, Redshift, and Athena.</li>
+          <li>Worked on the migration of customer search data de-identification pipelines from Kubeflow-based batch workflows to an AWS-based data platform leveraging Apache Spark. The migration aimed to address existing throughput limitations, incomplete data processing, and dependencies on Kubeflow infrastructure, supporting the use of de-identified search data for downstream model development, including Named Entity Recognition (NER) and intent classification.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="experience-item">
+      <h3 class="company-name">Toss Bank</h3>
+      <div class="job-title">Machine Learning Engineer</div>
+      <div class="job-period">Oct 2023 - Oct 2025</div>
+      <div class="job-description">
+        <ul>
+          <li>Built Machine Learning Platform contributing to flexible model development and deployment</li>
+          <li>Pioneered high-performance Online Feature Store Platform using ScyllaDB, achieving performance improvements in write throughput and read latency</li>
+          <li>Engineered large-scale Airflow batch systems managing 2K+ workflows across 7+ clusters with 99.9% uptime</li>
+          <li>Developed Python-based Credit Strategy System reducing deployment time by 50%</li>
+          <li>Built caching system using MongoDB, reducing errors by 60% in credit scoring system</li>
+          <li>Migrated data ingestion pipeline processing 9M+ daily records from Elasticsearch to MongoDB</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="experience-item">
+      <h3 class="company-name">Kakao Enterprise</h3>
+      <div class="job-title">Software Engineer, Machine Learning Platform</div>
+      <div class="job-period">Mar 2022 - Aug 2023</div>
+      <div class="job-description">
+        <ul>
+          <li>Developed and maintained large-scale MLOps platform managing over 2,000 GPUs across 20+ Kubernetes clusters</li>
+          <li>Built MSA components including backend API Server, CLI, SDK, and inference infrastructure</li>
+          <li>Managed Jupyter Notebook functionality integrating JupyterHub and Enterprise Gateway</li>
+          <li>Led GPU migration projects with 99.9% system uptime during facility relocations</li>
+          <li>Implemented Model Artifact resource functionality with CRUD APIs and versioning</li>
+          <li>Established unified API server error code policy across multiple backend teams</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="experience-item">
+      <h3 class="company-name">Kakao Enterprise</h3>
+      <div class="job-title">Software System Engineer, AI Lab</div>
+      <div class="job-period">Jul 2020 - Feb 2022</div>
+      <div class="job-description">
+        <ul>
+          <li>Built infrastructure and tools supporting voice-related research for 100+ AI researchers</li>
+          <li>Designed Voice Transcription Tool with React and Django enabling processing of 3K+ voice data daily</li>
+          <li>Operated voice data log management system handling 3M+ daily logs from 100K+ users</li>
+          <li>Built Kakao i Cloud STT service enabling 20+ custom user language models on Kubernetes</li>
+          <li>Developed real-time STT demo services with WebSocket streaming and file upload support</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Skills Section -->
+  <div class="section-card">
+    <h2 class="section-title">
+
+      Skills & Technologies
+    </h2>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h4>Programming Languages</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Golang</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">Kotlin</span>
+          <span class="skill-tag">Shell</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h4>Cloud Native & DevOps</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">Kubernetes</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">ArgoCD</span>
+          <span class="skill-tag">Helm</span>
+          <span class="skill-tag">Istio</span>
+          <span class="skill-tag">Terraform</span>
+          <span class="skill-tag">CI/CD</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h4>Databases & Storage</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">ScyllaDB</span>
+          <span class="skill-tag">Cassandra</span>
+          <span class="skill-tag">MongoDB</span>
+          <span class="skill-tag">MySQL</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h4>Machine Learning & Data</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">MLOps</span>
+          <span class="skill-tag">MLflow</span>
+          <span class="skill-tag">Airflow</span>
+          <span class="skill-tag">GPU Computing</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h4>Frameworks & Tools</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Spring</span>
+          <span class="skill-tag">AWS</span>
+          <span class="skill-tag">Linux</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Education Section -->
+  <div class="section-card">
+    <h2 class="section-title">
+
+      Education
+    </h2>
+
+    <div class="education-item">
+      <h3 class="school-name">Kyungpook National University</h3>
+      <div class="degree-info">Bachelor of Computer Science • GPA: 4.10/4.50</div>
+      <div class="education-period">2015 - 2021</div>
+    </div>
+
+    <div class="education-item">
+      <h3 class="school-name">Darmstadt University of Applied Sciences, Germany</h3>
+      <div class="degree-info">International Studies Program</div>
+      <div class="education-period">Spring 2020</div>
+    </div>
+  </div>
+
+</main>

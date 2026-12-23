@@ -1,22 +1,23 @@
 ---
-layout: page
+layout: about
 ---
 <style>
 #article-index { margin: 1rem 0 3rem; }
 #index-controls { display: flex; flex-wrap: wrap; gap: .7rem; align-items: center; margin: 0 0 1rem; }
-#index-controls input, #index-controls select { min-width: 0; padding: .65rem .8rem; border: 1px solid #aab2bf; border-radius: 6px; background: transparent; color: inherit; font: inherit; }
+#index-controls input, #index-controls select { min-width: 0; padding: .65rem .8rem; border: 1px solid #cfd6dc; border-radius: 7px; background: white; color: inherit; font: inherit; }
 #index-query { flex: 2 1 190px; }
 #index-category { flex: 1 1 150px; }
 #index-count { font-size: .9rem; opacity: .75; margin: 0 0 1rem; }
 #index-list { list-style: none; padding: 0; margin: 0; }
-#index-list .index-year { font-size: 1.15rem; font-weight: 600; margin: 1.5rem 0 .3rem; }
-#index-list .index-post { list-style: none; display: flex; align-items: baseline; gap: 1rem; padding: .65rem 0; margin: 0; border-bottom: 1px solid rgba(128,128,128,.23); }
-#index-list .index-title { font-size: 1rem; line-height: 1.4; overflow-wrap: anywhere; }
+#index-list .index-year { font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 .3rem; }
+#index-list .index-post { list-style: none; display: flex; align-items: baseline; gap: 1rem; padding: .65rem 0; margin: 0; border-bottom: 1px solid #eff0f2; }
+#index-list .index-title { font-size: 1rem; font-weight: 500; line-height: 1.4; overflow-wrap: anywhere; }
 #index-list .index-meta { font-size: .78rem; opacity: .8; margin-top: .2rem; }
 #index-list time { margin-left: auto; white-space: nowrap; font-size: .8rem; opacity: .8; }
 #index-controls[hidden], #index-list [hidden], #index-empty[hidden] { display: none !important; }
 @media(max-width: 480px) { #index-list .index-post { gap: .5rem; } #index-list time { font-size: .72rem; } }
 </style>
+<main class="page listing"><h1>Posts</h1><p class="lead">Notes on engineering, career, and life.</p>
 <div id="article-index">
   <div id="index-controls" hidden>
     <input id="index-query" type="search" aria-label="Search posts by title" placeholder="Search posts..." autocomplete="off">
@@ -43,7 +44,7 @@ layout: page
     {% endfor %}
   </ul>
   <p id="index-empty" hidden>No matching posts.</p>
-</div>
+</div></main>
 <script>
 (function () {
   const root = document.getElementById('article-index');
