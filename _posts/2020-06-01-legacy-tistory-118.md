@@ -14,11 +14,11 @@ legacy_original_category: "IT/알고리즘"
 <h4><b>문제 조건</b></h4>
 <hr/>
 <p>N×M (5≤N, M≤100)의 모눈종이 위에 아주 얇은 치즈가 &lt;그림 1&gt;과 같이 표시되어 있다. 단, N 은 세로 격자의 수이고, M 은 가로 격자의 수이다. 이 치즈는 냉동 보관을 해야만 하는데 실내온도에 내어놓으면 공기와 접촉하여 천천히 녹는다. 그런데 이러한 모눈종이 모양의 치즈에서 각 치즈 격자(작 은 정사각형 모양)의 4변 중에서 적어도 2변 이상이 실내온도의 공기와 접촉한 것은 정확히 한시간만에 녹아 없어져 버린다. 따라서 아래 &lt;그림 1&gt; 모양과 같은 치즈(회색으로 표시된 부분)라면 C로 표시된 모든 치즈 격자는 한 시간 후에 사라진다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/6d4b7f350b7df50a49554355.jpg"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 2636, 2638번 &quot;치즈&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/6d4b7f350b7df50a49554355.jpg"/></span></figure>
 </p>
 <p>&lt;그림 2&gt;와 같이 치즈 내부에 있는 공간은 치즈 외부 공기와 접촉하지 않는 것으로 가정한다. 그러므 로 이 공간에 접촉한 치즈 격자는 녹지 않고 C로 표시된 치즈 격자만 사라진다. 그러나 한 시간 후, 이 공간으로 외부공기가 유입되면 &lt;그림 3&gt;에서와 같이 C로 표시된 치즈 격자들이 사라지게 된다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/5757253e779d5d32bbba0308.jpg"/></span></figure>
-<figure><span><img alt="" loading="lazy" src="/assets/img/legacy/63181c991c02a72d00ef367c.jpg"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 2636, 2638번 &quot;치즈&quot; (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/5757253e779d5d32bbba0308.jpg"/></span></figure>
+<figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 2636, 2638번 &quot;치즈&quot; (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/63181c991c02a72d00ef367c.jpg"/></span></figure>
 </p>
 <p>모눈종이의 맨 가장자리에는 치즈가 놓이지 않는 것으로 가정한다. 입력으로 주어진 치즈가 모두 녹아 없어지는데 걸리는 정확한 시간을 구하는 프로그램을 작성하시오.</p>
 <p> </p>

@@ -23,14 +23,14 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p><span>그래서 내가 제안했다. " 주말에 같이 등산가자!"</span></p>
 <p><span>친구들이 흔쾌히 받아들여줬고 우린 <b>등산</b>을 떠났다!</span></p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/de7adda10a69ae79504f362f.jpg"/></span><figcaption>말도안되는 풍경..</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....?? (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/de7adda10a69ae79504f362f.jpg"/></span><figcaption>말도안되는 풍경..</figcaption>
 </figure>
 </p>
 <p>이 풍경이 도심속에서 20 ~30분만 차타고 나가면 보이는 풍경이다...</p>
 <p>진짜 ...말.도.안.된.다.</p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/f012a56c62e0e0a38558cde1.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/76042f0a08c2e214e069b07d.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....?? (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/f012a56c62e0e0a38558cde1.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....?? (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/76042f0a08c2e214e069b07d.jpg"/></span></div>
 <figcaption>멋쟁이 도르츠</figcaption>
 </figure>
 </p>
@@ -38,7 +38,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/7f71e9786a3f4e36d9a1bafc.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/a56c3f9697c87936f598cb85.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....?? (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/7f71e9786a3f4e36d9a1bafc.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....?? (원문 이미지 5)" loading="lazy" src="/assets/img/legacy/a56c3f9697c87936f598cb85.jpg"/></span></div>
 <figcaption>아므가 강아지</figcaption>
 </figure>
 </p>
@@ -49,7 +49,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>솔직히 조금 무섭긴 했따 ㅎㅎ</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/eeed21cc727244ead59628f1.jpg"/></span><figcaption>도르츠와 아베</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....?? (원문 이미지 6)" loading="lazy" src="/assets/img/legacy/eeed21cc727244ead59628f1.jpg"/></span><figcaption>도르츠와 아베</figcaption>
 </figure>
 </p>
 <p>조금만 움직이니 게르가 하나 둘 씩 보이기 시작한다.</p>
@@ -57,7 +57,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/b06572b223051269388799c3.jpg"/></span><figcaption>넘 이쁘다..</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....?? (원문 이미지 7)" loading="lazy" src="/assets/img/legacy/b06572b223051269388799c3.jpg"/></span><figcaption>넘 이쁘다..</figcaption>
 </figure>
 </p>
 <p>동네 뒷산 <span>클라쓰,,,</span></p>
@@ -67,7 +67,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/0ff252b86323ad31db45341c.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/2430cebc27be5674224c6d5f.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....?? (원문 이미지 8)" loading="lazy" src="/assets/img/legacy/0ff252b86323ad31db45341c.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....?? (원문 이미지 9)" loading="lazy" src="/assets/img/legacy/2430cebc27be5674224c6d5f.jpg"/></span></div>
 <figcaption>신났다 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ</figcaption>
 </figure>
 </p>
@@ -78,28 +78,28 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/27660b9e0f8c38f72f4c7892.jpg"/></span><figcaption>꽃 향기 맡는 컨셉</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....?? (원문 이미지 10)" loading="lazy" src="/assets/img/legacy/27660b9e0f8c38f72f4c7892.jpg"/></span><figcaption>꽃 향기 맡는 컨셉</figcaption>
 </figure>
 </p>
 <p>한 폭의 그림? ㅇㅈ</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/943082fd3b04070d55ca8202.jpg"/></span><figcaption>햇빛마저 도와주죠?</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....?? (원문 이미지 11)" loading="lazy" src="/assets/img/legacy/943082fd3b04070d55ca8202.jpg"/></span><figcaption>햇빛마저 도와주죠?</figcaption>
 </figure>
 </p>
 <p>한 줄기의 광원과 게르,,, 그리고 나... 오 쓋 ㅈㅅㅈㅅㅈㅅ 죄송합니당 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/7f297aaece360e5da3661282.jpg"/></span><figcaption>이런 풍경의 연속...</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....?? (원문 이미지 12)" loading="lazy" src="/assets/img/legacy/7f297aaece360e5da3661282.jpg"/></span><figcaption>이런 풍경의 연속...</figcaption>
 </figure>
 </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/a45331222cf26db6b66335b9.jpg"/></span><figcaption>저기 보이는 3명 친구들이 팀원이랑 도르츠 인듯??</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....?? (원문 이미지 13)" loading="lazy" src="/assets/img/legacy/a45331222cf26db6b66335b9.jpg"/></span><figcaption>저기 보이는 3명 친구들이 팀원이랑 도르츠 인듯??</figcaption>
 </figure>
 </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/6c049bb257e0e0246951627b.jpg"/></span></figure>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....?? (원문 이미지 14)" loading="lazy" src="/assets/img/legacy/6c049bb257e0e0246951627b.jpg"/></span></figure>
 </p>
 <p>넘모 아름답지 않습니까?</p>
 <p> </p>

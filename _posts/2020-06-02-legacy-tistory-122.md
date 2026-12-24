@@ -31,7 +31,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>울란바토르는 아주 구소련 느낌이 강했다.</p>
 <p>예전에 블라디보스톡 갔을 때 보다 훨씬 더 오래된 소련 느낌이 었다.</p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/c88c3e8f9cfbf09bd4cf5a00.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/059c9a472ff2cbbb860972c1.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 02. 몽골은 초원만 있다?? NEVER!! (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/c88c3e8f9cfbf09bd4cf5a00.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 02. 몽골은 초원만 있다?? NEVER!! (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/059c9a472ff2cbbb860972c1.jpg"/></span></div>
 <figcaption>숙소 들어가는 대문... 그리고 숙소 엘리베이터... ㅎㅎ</figcaption>
 </figure>
 </p>
@@ -40,7 +40,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/aaa49486f84d0da92dde1ccd.png"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/46a4cb5f849b10a510bffdc4.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 02. 몽골은 초원만 있다?? NEVER!! (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/aaa49486f84d0da92dde1ccd.png"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 02. 몽골은 초원만 있다?? NEVER!! (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/46a4cb5f849b10a510bffdc4.jpg"/></span></div>
 <figcaption>숙소 처음 들어갈 때 문을 못 열어서 참 고생했다.</figcaption>
 </figure>
 </p>
@@ -52,7 +52,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/d4f7f3f1584ca21d993428d1.jpg"/></span><figcaption>몽골 최고 맛집 캘리포니아!!</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 02. 몽골은 초원만 있다?? NEVER!! (원문 이미지 5)" loading="lazy" src="/assets/img/legacy/d4f7f3f1584ca21d993428d1.jpg"/></span><figcaption>몽골 최고 맛집 캘리포니아!!</figcaption>
 </figure>
 </p>
 <p> </p>
@@ -66,7 +66,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>근데 몽골 물가에 비하면 저렴한 건 절대 아니다.ㅎㅎ</p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/650381d6f1d135ba0dd6c236.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/a312bebd25ef32a75c9cbf16.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 02. 몽골은 초원만 있다?? NEVER!! (원문 이미지 6)" loading="lazy" src="/assets/img/legacy/650381d6f1d135ba0dd6c236.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 02. 몽골은 초원만 있다?? NEVER!! (원문 이미지 7)" loading="lazy" src="/assets/img/legacy/a312bebd25ef32a75c9cbf16.jpg"/></span></div>
 <figcaption>악! 또 먹고 싶당</figcaption>
 </figure>
 </p>
@@ -74,7 +74,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/8bfc2a6993cd18af5daa4ab5.png"/></span><figcaption>몽골 명물 칭기즈칸 동상 앞에서 한 컷!</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 02. 몽골은 초원만 있다?? NEVER!! (원문 이미지 8)" loading="lazy" src="/assets/img/legacy/8bfc2a6993cd18af5daa4ab5.png"/></span><figcaption>몽골 명물 칭기즈칸 동상 앞에서 한 컷!</figcaption>
 </figure>
 </p>
 <p> </p>

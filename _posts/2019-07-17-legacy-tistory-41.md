@@ -11,8 +11,8 @@ legacy_original_category: "Daily/LG 글로벌 챌린저 25th"
 ---
 
 <div class="legacy-article">
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/5c265da05c77eef7b73d36ad.jpg"/></span></figure>
-<figure><span><img alt="" loading="lazy" src="/assets/img/legacy/32f7b7bc0dc867576963bbb7.jpg"/></span></figure>
+<p><figure><span><img alt="[LG 글로벌챌린저] LG글챌 25기 합격띠!! (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/5c265da05c77eef7b73d36ad.jpg"/></span></figure>
+<figure><span><img alt="[LG 글로벌챌린저] LG글챌 25기 합격띠!! (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/32f7b7bc0dc867576963bbb7.jpg"/></span></figure>
 </p>
 <p> </p>
 <p>너무 좋다.</p>

@@ -16,7 +16,7 @@ legacy_original_category: "IT/알고리즘"
 <p><a href="https://www.acmicpc.net/problem/15953">https://www.acmicpc.net/problem/15953</a></p>
 <h4><b>문제 조건</b></h4>
 <hr/>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/8142d540e7d920c4cbe941bb.png"/></span></figure>
+<p><figure><span><img alt="&lt;백준 알고리즘&gt; 15953번 &quot;상금 헌터&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/8142d540e7d920c4cbe941bb.png"/></span></figure>
 </p>
 <p>제이지는 자신이 코드 페스티벌에 출전하여 받을 수 있을 상금이 얼마인지 궁금해졌다. 그는 자신이 두 번의 코드 페스티벌 본선 대회에서 얻을 수 있을 총 상금이 얼마인지 알아보기 위해, 상상력을 발휘하여 아래와 같은 가정을 하였다.</p>
 <ul>

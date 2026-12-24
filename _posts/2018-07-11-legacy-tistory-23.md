@@ -15,7 +15,7 @@ legacy_original_category: "IT/알고리즘"
 <p>그래서 level 2로 낮춰서 처음 본 문제가 "124나라의 숫자"라는 문제였다.</p>
 <p> </p>
 <p>문제는 이러하다! (출처 - programmers.co.kr)</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/ddb7cbe44ee1fbab7f974948.png"/></span></figure>
+<p><figure><span><img alt="&lt;알고리즘&gt; &quot;124 나라의 숫자&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/ddb7cbe44ee1fbab7f974948.png"/></span></figure>
 </p>
 <p> </p>
 <p>쭉 나열해보니 규칙은 생각보다 쉽게 찾게되었다.</p>
@@ -39,7 +39,7 @@ legacy_original_category: "IT/알고리즘"
 <p> </p>
 <p>사실 그렇게 어려운 문제는 아니긴한데 생각보다 조금 까다로웠던 것 같다.</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/ed9cc88f0342d9a6cbd8598b.png"/></span></figure>
+<p><figure><span><img alt="&lt;알고리즘&gt; &quot;124 나라의 숫자&quot; (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/ed9cc88f0342d9a6cbd8598b.png"/></span></figure>
 </p>
 <p> </p>
 <p>처음에 ArrayList 가 아닌 그냥 String 배열로 잡으니깐 너무 메모리 사용이 많아서 접고 ArrayList를 사용하였다. </p>
@@ -49,7 +49,7 @@ legacy_original_category: "IT/알고리즘"
 <p> </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/a728a5cd33369cb3a1d67c64.png"/></span></figure>
+<p><figure><span><img alt="&lt;알고리즘&gt; &quot;124 나라의 숫자&quot; (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/a728a5cd33369cb3a1d67c64.png"/></span></figure>
 </p>
 <p> </p>
 <p>내가 처음에 생각했던 재귀를 그냥 while문으로 만들어 놓은 것이다.</p>

@@ -20,7 +20,7 @@ legacy_original_category: "Review/IT Devices Review"
 <p> </p>
 <p>그래서 기계식 키보드 중에서도 <b>적축</b>을 구매했습니다.</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/cd987abd1e4eba37a9ce040d.png"/></span><figcaption>출처 : https://smartstore.naver.com/naslan/products/4634905735?NaPm=ct%3Dkb0t4l3f%7Cci%3Dcheckout%7Ctr%3Dppc%7Ctrx%3D%7Chk%3De886ad02b175ffbd5660a255c83bd83d57d68d7f</figcaption>
+<p><figure><span><img alt="[IT 기기 리뷰] &lt;기계식 키보드&gt; 가성비 갑 필립스 G614 LED 게이밍 기계식 키보드 (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/cd987abd1e4eba37a9ce040d.png"/></span><figcaption>출처 : https://smartstore.naver.com/naslan/products/4634905735?NaPm=ct%3Dkb0t4l3f%7Cci%3Dcheckout%7Ctr%3Dppc%7Ctrx%3D%7Chk%3De886ad02b175ffbd5660a255c83bd83d57d68d7f</figcaption>
 </figure>
 </p>
 <p> </p>
@@ -37,24 +37,24 @@ legacy_original_category: "Review/IT Devices Review"
 <p> </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/639b7e82e704816a28dca2ec.png"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/5cd2de037587a6b69650176c.png"/></span></div>
+<div><span><img alt="[IT 기기 리뷰] &lt;기계식 키보드&gt; 가성비 갑 필립스 G614 LED 게이밍 기계식 키보드 (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/639b7e82e704816a28dca2ec.png"/></span><span><img alt="[IT 기기 리뷰] &lt;기계식 키보드&gt; 가성비 갑 필립스 G614 LED 게이밍 기계식 키보드 (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/5cd2de037587a6b69650176c.png"/></span></div>
 <figcaption>키보드 박스 </figcaption>
 </figure>
-<figure><span><img alt="" loading="lazy" src="/assets/img/legacy/469f8522f968dc72b1756c46.jpg"/></span><figcaption>적축</figcaption>
+<figure><span><img alt="[IT 기기 리뷰] &lt;기계식 키보드&gt; 가성비 갑 필립스 G614 LED 게이밍 기계식 키보드 (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/469f8522f968dc72b1756c46.jpg"/></span><figcaption>적축</figcaption>
 </figure>
 </p>
 <p> </p>
 <p>키보드 구성품은 키보드, usb 케이블, 키보드 뽑는 기구? 가 들어있었어요.</p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/d5afdbe786c28b07c2465348.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/e5dfebac25db2a9aef7fb01b.jpg"/></span></div>
+<div><span><img alt="[IT 기기 리뷰] &lt;기계식 키보드&gt; 가성비 갑 필립스 G614 LED 게이밍 기계식 키보드 (원문 이미지 5)" loading="lazy" src="/assets/img/legacy/d5afdbe786c28b07c2465348.jpg"/></span><span><img alt="[IT 기기 리뷰] &lt;기계식 키보드&gt; 가성비 갑 필립스 G614 LED 게이밍 기계식 키보드 (원문 이미지 6)" loading="lazy" src="/assets/img/legacy/e5dfebac25db2a9aef7fb01b.jpg"/></span></div>
 <figcaption>디자인이 참 이쁘죠?</figcaption>
 </figure>
 </p>
 <p>디자인은 이렇게 생겼답니다!</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/34e565a0a8dcb0d7ec9b4c63.jpg"/></span></figure>
+<p><figure><span><img alt="[IT 기기 리뷰] &lt;기계식 키보드&gt; 가성비 갑 필립스 G614 LED 게이밍 기계식 키보드 (원문 이미지 7)" loading="lazy" src="/assets/img/legacy/34e565a0a8dcb0d7ec9b4c63.jpg"/></span></figure>
 </p>
 <p>팜레스트도 함께 주는데 참 편리하더라구요.</p>
 <p> </p>

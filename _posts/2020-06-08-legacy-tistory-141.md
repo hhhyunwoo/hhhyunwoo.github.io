@@ -119,7 +119,7 @@ legacy_original_category: "Review/Book Review"
 <p>3. 세계 문화 인식의 변화</p>
 <p>- 과거 사람들은 전쟁을 긍정적으로, 또는 필요악으로 생각했다. 하지만 현대 사람들은 전쟁을 막을 수 있는 악이라고 보고 있다. </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/34aa2282df25f27bd023ef20.png"/></span></figure>
+<p><figure><span><img alt="&lt;사피엔스&gt; 18. 끝없는 혁명 (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/34aa2282df25f27bd023ef20.png"/></span></figure>
 </p>
 <p> </p>
 <p>이러한 고리는 전쟁에 새로운 장애물을 만들어 낸다.</p>

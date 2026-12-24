@@ -14,7 +14,7 @@ legacy_original_category: "IT/알고리즘"
 <h4><b>문제 조건</b></h4>
 <hr/><hr/>
 <p><span>A도시는 전기버스를 운행하려고 한다. 전기버스는 한번 충전으로 이동할 수 있는 정류장 수가 정해져 있어서, 중간에 충전기가 설치된 정류장을 만들기로 했다.<br/><br/>버스는 0번에서 출발해 종점인 N번 정류장까지 이동하고, 한번 충전으로 최대한 이동할 수 있는 정류장 수 K가 정해져 있다.<br/><br/>충전기가 설치된 M개의 정류장 번호가 주어질 때, 최소한 몇 번의 충전을 해야 종점에 도착할 수 있는지 출력하는 프로그램을 만드시오.<br/><br/>만약 충전기 설치가 잘못되어 종점에 도착할 수 없는 경우는 0을 출력한다. 출발지에는 항상 충전기가 설치되어 있지만 충전횟수에는 포함하지 않는다.</span></p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/ec4618b59fb08d8c19626ae4.png"/></span></figure>
+<p><figure><span><img alt="&lt;SWEA알고리즘&gt; 4831번 &quot;전기 버스 &quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/ec4618b59fb08d8c19626ae4.png"/></span></figure>
 </p>
 <h4> </h4>
 <h4><b>Input</b></h4>

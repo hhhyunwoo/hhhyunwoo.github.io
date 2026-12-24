@@ -12,8 +12,8 @@ legacy_original_category: "Daily/4차산업혁명 청년체험단"
 
 <div class="legacy-article">
 <p>오늘 4차산업 청년 체험단 1차 사전교육을 다녀왔다!!! </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/b6e48e4db7cee5b7400bd906.jpg"/></span></figure>
-<figure><span><img alt="" loading="lazy" src="/assets/img/legacy/b1bb6ab43333ceb7cb46bd01.jpg"/></span><figcaption>4차산업혁명이라는 말에 걸맞게 드론 날리는 체험도 할 수 있었다!! 너무 재밌었다!</figcaption>
+<p><figure><span><img alt="[4차산업혁명 청년체험단] 1차 사전교육 후기! (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/b6e48e4db7cee5b7400bd906.jpg"/></span></figure>
+<figure><span><img alt="[4차산업혁명 청년체험단] 1차 사전교육 후기! (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/b1bb6ab43333ceb7cb46bd01.jpg"/></span><figcaption>4차산업혁명이라는 말에 걸맞게 드론 날리는 체험도 할 수 있었다!! 너무 재밌었다!</figcaption>
 </figure>
 </p>
 <p> </p>

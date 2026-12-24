@@ -77,7 +77,7 @@ print(min(res))
 <h3> </h3>
 <h3>*파이썬 문법 정리</h3>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/38790e4bd8bc3a3a23660a73.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 1389번 &quot;케빈 베이컨의 6단계 법칙&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/38790e4bd8bc3a3a23660a73.png"/></span></figure>
 </p>
 <p><a href="https://www.acmicpc.net/user/soyuz67">soyuz67</a>님의 숏코딩 파이썬 코드이다.</p>
 <p> </p>

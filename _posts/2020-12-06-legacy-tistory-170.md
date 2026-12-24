@@ -25,7 +25,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p>징기스칸 동상이 있는 곳은 역시 많은 사람들이 찾는 관광지 답게 다양한 볼거리가 있었다.</p>
 <p>먼저 유명한 독수리 팔에 얹히기!</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/ade83c792063095bac2315f1.jpg"/></span><figcaption>생각보다 엄청 컸다!!</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 12. 테를지 국립공원 2일차 + 징기스칸 동상 (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/ade83c792063095bac2315f1.jpg"/></span><figcaption>생각보다 엄청 컸다!!</figcaption>
 </figure>
 </p>
 <p>나는 사실 좀 돈 아깝다고 생각해서 건너뛰었는데 지금 생각해보니, 사진 찍는게 다 남는건데 해볼 걸 이라는 생각이 든다 ^^</p>
@@ -34,7 +34,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p>또 활쏘기 체험도 있었다! (체험인가..? 내 돈 내 산 인데ㅎ   어쨌든 )</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/4521bb7ef3c3492391140a02.jpg"/></span></figure>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 12. 테를지 국립공원 2일차 + 징기스칸 동상 (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/4521bb7ef3c3492391140a02.jpg"/></span></figure>
 </p>
 <p> 맨첨에 해보고 너무 재밌어서 한번 더 했다 ㅎㅎ</p>
 <p>사실 활쏘기는 어디서나 해볼 수 있었지만, 활이랑 과녁 그리고 배경이 너무 만족스러웠다.</p>
@@ -48,7 +48,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/45df62cc9ed37861e9787984.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/491bde6d7a995bd2dcc0d74d.png"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 12. 테를지 국립공원 2일차 + 징기스칸 동상 (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/45df62cc9ed37861e9787984.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 12. 테를지 국립공원 2일차 + 징기스칸 동상 (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/491bde6d7a995bd2dcc0d74d.png"/></span></div>
 <figcaption>징기스칸 동상앞에서 한 컷! (초상권을 위하여...!)</figcaption>
 </figure>
 </p>
@@ -56,7 +56,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/0ec3def71681be8a26692a29.jpg"/></span><figcaption>가는 길 휴게소</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 12. 테를지 국립공원 2일차 + 징기스칸 동상 (원문 이미지 5)" loading="lazy" src="/assets/img/legacy/0ec3def71681be8a26692a29.jpg"/></span><figcaption>가는 길 휴게소</figcaption>
 </figure>
 </p>
 <p> </p>
@@ -64,7 +64,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>역시 휴게소는 우리가 생각하는 그런 휴게소는 아니다 ㅇㅅㅇ</p>
 <p> </p>
 <p>위에 사진처럼 게르있고 먹을 것들 몇개 파는 곳이다!<br/><br/></p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/84bb25f0f3fb48cedb089b6e.jpg"/></span><figcaption>내 사랑 호쇼르와 몽골 우유</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 12. 테를지 국립공원 2일차 + 징기스칸 동상 (원문 이미지 6)" loading="lazy" src="/assets/img/legacy/84bb25f0f3fb48cedb089b6e.jpg"/></span><figcaption>내 사랑 호쇼르와 몽골 우유</figcaption>
 </figure>
 </p>
 <p>전날 테를지로 가는 길에 휴게소에서 먹었던 호쇼르가 너무 생각나서 호쇼르를 또 먹었다. ㅎㅎ</p>
@@ -84,7 +84,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>엄청나게 고소했다. 우유가 아닌가.. 사골 국물 같은 느낌??</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/87aaa335ba0cea4ef4c9a108.png"/></span></figure>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 12. 테를지 국립공원 2일차 + 징기스칸 동상 (원문 이미지 7)" loading="lazy" src="/assets/img/legacy/87aaa335ba0cea4ef4c9a108.png"/></span></figure>
 </p>
 <p>마지막은 뭔가 좀 맘에 드는 사진..!</p>
 <p>사진 찍을 때 딱 비가 내리는 타이밍이었는데 꽤 근사했다.</p>

@@ -17,7 +17,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>그렇게 또 일주일이 흘렀다. </p>
 <p>개발도 하고, 몽골 현지 친구들이랑 놀러도 다니고, 새로운 한국팀도 와서 시간이 후딱 지나간 것 같다.</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/3eb7a215cd23233367d0d2fe.png"/></span><figcaption>문화 교육 사진!</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/3eb7a215cd23233367d0d2fe.png"/></span><figcaption>문화 교육 사진!</figcaption>
 </figure>
 </p>
 <p>이렇게 문화 교육도 진행하는데 몽골 현지 학생들에게 우리 한국 봉사단원들이 한국 문화를 알려주며 같이 게임도 진행한다.</p>
@@ -29,7 +29,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p>이번 주말은 특별한 날이다!</p>
 <p>후레 대학교에 교수님으로 계신 김영미 교수님 별장에 놀러가는 것이다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/0f7fc0732671ce86a6fd6b93.jpg"/></span><figcaption>도심에서 한 시간 정도 떨어진 곳에 위치해있었다.</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/0f7fc0732671ce86a6fd6b93.jpg"/></span><figcaption>도심에서 한 시간 정도 떨어진 곳에 위치해있었다.</figcaption>
 </figure>
 </p>
 <p>몽골에는 도시에 사는 대부분의 사람들이 조금 떨어진 곳에 별장을 가지고 있다.</p>
@@ -37,7 +37,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>그래서 겨울에 별장이 많은 곳에는 불을 피울 때 쓰레기나 좋지 않은 것들을 많이써서 대기 오염이 매우 심하다고 하셨다. 그래도 여름이라서 울란바토르 안에는 조금 그랬지만 외각으로 나가니 아주 좋았다.</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/84a5a121e40aa51d56b18557.jpg"/></span></figure>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/84a5a121e40aa51d56b18557.jpg"/></span></figure>
 </p>
 <p> </p>
 <p>더 특별한 것은 몽골 현지 친구들이랑 같이가서 이 친구들이 진짜 몽골 요리 허르헉을 전통요리 방식으로 해주었다.</p>
@@ -45,7 +45,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/a21386132527069ca47d7c6e.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/3e65b349af0042836296b5be.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/a21386132527069ca47d7c6e.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 5)" loading="lazy" src="/assets/img/legacy/3e65b349af0042836296b5be.jpg"/></span></div>
 <figcaption>흔한 동네 풍경 (우리나라 시골이랑 비슷한 것 같기도 하고,,,?? ㅋㅋㅋ)</figcaption>
 </figure>
 </p>
@@ -58,7 +58,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>흔들면서 돌의 열기가 재료들에게 전달되고 압력 찜기안에서 압력을 통해 재료들이 익는다.</p>
 <p>이렇게 막 흔들면서 반복하다보면 요리가 완성되는데 진짜 신기했다.</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/35df40876a47d55d47c73f12.png"/></span><figcaption>양머리 보이시나요,,,?? 조금 징그러웠다는,,,,</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 6)" loading="lazy" src="/assets/img/legacy/35df40876a47d55d47c73f12.png"/></span><figcaption>양머리 보이시나요,,,?? 조금 징그러웠다는,,,,</figcaption>
 </figure>
 </p>
 <p> </p>
@@ -72,7 +72,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/4d6778bb907f0b15db381501.jpg"/></span><figcaption>저기 보이는 당근, 양파, 양고기를 한 곳에 넣고 찐다.</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 7)" loading="lazy" src="/assets/img/legacy/4d6778bb907f0b15db381501.jpg"/></span><figcaption>저기 보이는 당근, 양파, 양고기를 한 곳에 넣고 찐다.</figcaption>
 </figure>
 </p>
 <p> </p>
@@ -83,7 +83,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>진짜 신기했다 ㅋㅋㅋㅋㅋㅋ</p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/307a961eb2e57a5fc678331a.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/4ec63f20b2fcc003c283ff0a.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 8)" loading="lazy" src="/assets/img/legacy/307a961eb2e57a5fc678331a.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 9)" loading="lazy" src="/assets/img/legacy/4ec63f20b2fcc003c283ff0a.jpg"/></span></div>
 <figcaption>꽤나 힘든 작업으로 보였다... ㅎㅎ</figcaption>
 </figure>
 </p>
@@ -92,20 +92,20 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/23023d791a9986eb6ae8f55e.png"/></span><figcaption>진짜 이렇게 직접 돌도 골라서 주웠다.</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 10)" loading="lazy" src="/assets/img/legacy/23023d791a9986eb6ae8f55e.png"/></span><figcaption>진짜 이렇게 직접 돌도 골라서 주웠다.</figcaption>
 </figure>
 </p>
 <p>돌도 직접 우리가 강가에서 구해서 씻고 넣었다.</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/ec97e3e504d660cb8da47f19.jpg"/></span><figcaption>넘흐 평화롭지 않나요</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 11)" loading="lazy" src="/assets/img/legacy/ec97e3e504d660cb8da47f19.jpg"/></span><figcaption>넘흐 평화롭지 않나요</figcaption>
 </figure>
 </p>
 <p> 흔한 몽골 시골의 풍경....</p>
 <p> </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/3967801af0d8a049ba1d62cc.jpg"/></span><figcaption>요리하는 친구들!</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 12)" loading="lazy" src="/assets/img/legacy/3967801af0d8a049ba1d62cc.jpg"/></span><figcaption>요리하는 친구들!</figcaption>
 </figure>
 </p>
 <p>꽤나 오랜 시간동안 요리를 진행한 것 같다.</p>
@@ -114,7 +114,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/38cc3d36bbcda263d516ff07.jpg"/></span><figcaption>완성된 허르헉!</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 13)" loading="lazy" src="/assets/img/legacy/38cc3d36bbcda263d516ff07.jpg"/></span><figcaption>완성된 허르헉!</figcaption>
 </figure>
 </p>
 <p>완성된 허르헉 요리이다!!</p>
@@ -129,7 +129,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/d9b40023d5d53e5ed5e48782.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/57d554a91785ab79ff61a24f.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 14)" loading="lazy" src="/assets/img/legacy/d9b40023d5d53e5ed5e48782.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!) (원문 이미지 15)" loading="lazy" src="/assets/img/legacy/57d554a91785ab79ff61a24f.jpg"/></span></div>
 <figcaption>저게 갈비였나?? 어쨌든 맛있는 부위!!</figcaption>
 </figure>
 </p>

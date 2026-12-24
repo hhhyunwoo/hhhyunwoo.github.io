@@ -14,7 +14,7 @@ published: false
 <div class="legacy-article">
 <h3><b>[Movie Review]  천재수학자 '존 내쉬'의 멋진 이야기  "뷰티풀마인드"</b></h3>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/1b4ec7bbf2ae633b6603dee3.jpg"/></span><figcaption>러셀크로우의 연기는 충격적,,,,</figcaption>
+<p><figure><span><img alt="[Movie Review] 천재수학자 &#x27;존 내쉬&#x27;의 감동 실화 이야기 &quot;뷰티풀마인드&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/1b4ec7bbf2ae633b6603dee3.jpg"/></span><figcaption>러셀크로우의 연기는 충격적,,,,</figcaption>
 </figure>
 </p>
 <p> </p>
@@ -22,7 +22,7 @@ published: false
 <p> </p>
 <p>게임이론에 대해 공부하다가 존 내쉬라는 수학자를 알게 되었다.</p>
 <p>약 150년간 경제학의 근간이 되어왔던 애덤 스미스의 자본주의 이론을 깨부수는 존 내쉬의 내쉬균형 이론은 가히 충격적이었다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/04dcbdc41004750ac3ae1988.png"/></span><figcaption>위키피디아</figcaption>
+<p><figure><span><img alt="[Movie Review] 천재수학자 &#x27;존 내쉬&#x27;의 감동 실화 이야기 &quot;뷰티풀마인드&quot; (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/04dcbdc41004750ac3ae1988.png"/></span><figcaption>위키피디아</figcaption>
 </figure>
 </p>
 <p>그렇게 존 내쉬에 관심을 가지게 되고 게임이론에 대해 좀 살펴보기 시작했다.</p>

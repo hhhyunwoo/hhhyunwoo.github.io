@@ -14,7 +14,7 @@ legacy_original_category: "IT/알고리즘"
 <h4><b>문제 조건</b></h4>
 <hr/>
 <p>미세먼지를 제거하기 위해 구사과는 공기청정기를 설치하려고 한다. 공기청정기의 성능을 테스트하기 위해 구사과는 집을 크기가 R×C인 격자판으로 나타냈고, 1×1 크기의 칸으로 나눴다. 구사과는 뛰어난 코딩 실력을 이용해 각 칸 (r, c)에 있는 미세먼지의 양을 실시간으로 모니터링하는 시스템을 개발했다. (r, c)는 r행 c열을 의미한다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/fe584bfc7fae3c6afa260484.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 4864번 &quot;숫자카드&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/fe584bfc7fae3c6afa260484.png"/></span></figure>
 </p>
 <p>공기청정기는 항상 1번 열에 설치되어 있고, 크기는 두 행을 차지한다. 공기청정기가 설치되어 있지 않은 칸에는 미세먼지가 있고, (r, c)에 있는 미세먼지의 양은 Ar,c이다.</p>
 <p>1초 동안 아래 적힌 일이 순서대로 일어난다.</p>
@@ -37,17 +37,17 @@ legacy_original_category: "IT/알고리즘"
 </li>
 </ol>
 <p>다음은 확산의 예시이다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/24bec18c7291da149d6c54cf.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 4864번 &quot;숫자카드&quot; (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/24bec18c7291da149d6c54cf.png"/></span></figure>
 </p>
 <p>왼쪽과 오른쪽에 칸이 없기 때문에, 두 방향으로만 확산이 일어났다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/88d6091ef34d48db3eb711e7.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 4864번 &quot;숫자카드&quot; (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/88d6091ef34d48db3eb711e7.png"/></span></figure>
 </p>
 <p>인접한 네 방향으로 모두 확산이 일어난다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/199ae8527b108f8755246abd.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 4864번 &quot;숫자카드&quot; (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/199ae8527b108f8755246abd.png"/></span></figure>
 </p>
 <p>공기청정기가 있는 칸으로는 확산이 일어나지 않는다.</p>
 <p>공기청정기의 바람은 다음과 같은 방향으로 순환한다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/938aff95add162ab2711d4f9.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 4864번 &quot;숫자카드&quot; (원문 이미지 5)" loading="lazy" src="/assets/img/legacy/938aff95add162ab2711d4f9.png"/></span></figure>
 </p>
 <p>방의 정보가 주어졌을 때, T초가 지난 후 구사과의 방에 남아있는 미세먼지의 양을 구해보자.</p>
 <p> </p>

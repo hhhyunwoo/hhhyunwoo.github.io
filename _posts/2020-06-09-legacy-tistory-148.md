@@ -48,12 +48,12 @@ legacy_original_category: "IT/알고리즘"
 <p> </p>
 <p> </p>
 <p>단순히 노드의 Parent를 찾기위해서는 </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/c8876ea05026360696784a06.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; [Union-Collapsing Find] 10775번 &quot;공항&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/c8876ea05026360696784a06.png"/></span></figure>
 </p>
 <p>이와 같이 재귀를 사용하거나 while 문으로 단순하게 찾을 수 있다.</p>
 <p>하지만 이렇게 되면 인풋값이 많아질때 문제가 발생한다.</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/035d2216cfb0d33d60baace7.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; [Union-Collapsing Find] 10775번 &quot;공항&quot; (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/035d2216cfb0d33d60baace7.png"/></span></figure>
 </p>
 <p> </p>
 <p>이렇게 트리의 길이가 무한히 길어진다는 것이다.</p>
@@ -64,7 +64,7 @@ legacy_original_category: "IT/알고리즘"
 <h4>이를 해결하기 위해 사용하는 기법이<i><b> Collapsing Find</b></i>이다.</h4>
 <p>Find 과정중에 collapsing을 해주면서 트리의 길이를 낮추어 주는 것이다.</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/cde658b72a6670cd63118c00.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; [Union-Collapsing Find] 10775번 &quot;공항&quot; (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/cde658b72a6670cd63118c00.png"/></span></figure>
 </p>
 <p> </p>
 <p>재귀적 성질을 이용하여, root node에서는 자신을 리턴하고, 그것이 아니라면 자신의 parent node를 찾아서 값을 갱신해준다.</p>

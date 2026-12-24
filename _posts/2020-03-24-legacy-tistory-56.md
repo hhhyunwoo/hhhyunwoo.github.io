@@ -14,7 +14,7 @@ legacy_original_category: "Daily/Life in Darmstadt"
 <p>2020/03/23</p>
 <p>허허 웃음도 안나온다.</p>
 <p>코로나 때문에 비행기 취소가 진짜 나한테도 일어나는구나,,,,</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/d5831fd4ac62a6c4ccba164a.png"/></span><figcaption>그래 너처럼 웃자! 웃어야 복이오지 :)</figcaption>
+<p><figure><span><img alt="[독일 담슈타트 교환학생] 2020/03/23 &#x27;코로나&#x27; VS &#x27;나&#x27; = 310만원? (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/d5831fd4ac62a6c4ccba164a.png"/></span><figcaption>그래 너처럼 웃자! 웃어야 복이오지 :)</figcaption>
 </figure>
 </p>
 <p> </p>
@@ -31,9 +31,9 @@ legacy_original_category: "Daily/Life in Darmstadt"
 <p> </p>
 <p>그렇게 22일 친구들과 작별 파티 후 23일 17시 20분 경 집을 나섰다. 기숙사의 짐 싹 다 비우고, 청소 까지 깨끗이 싹 하고 길을 나섰다.</p>
 <p>대만 친구 스티븐이 도와줘서 너무 고마웠고 다음에 다른나라에서 꼭 다시 보자고 이야기하고 나는 공항 버스를 탔다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/e8cb02f03050144b26d60f34.png"/></span><figcaption>짐 다 싸고 마지막이라고 인증샷 까지 찍었는데,,,,, ㅜㅜㅜ</figcaption>
+<p><figure><span><img alt="[독일 담슈타트 교환학생] 2020/03/23 &#x27;코로나&#x27; VS &#x27;나&#x27; = 310만원? (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/e8cb02f03050144b26d60f34.png"/></span><figcaption>짐 다 싸고 마지막이라고 인증샷 까지 찍었는데,,,,, ㅜㅜㅜ</figcaption>
 </figure>
-<figure><span><img alt="" loading="lazy" src="/assets/img/legacy/6c6d24cfdce4d398120ec153.png"/></span></figure>
+<figure><span><img alt="[독일 담슈타트 교환학생] 2020/03/23 &#x27;코로나&#x27; VS &#x27;나&#x27; = 310만원? (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/6c6d24cfdce4d398120ec153.png"/></span></figure>
 </p>
 <p> </p>
 <p> </p>
@@ -53,7 +53,7 @@ legacy_original_category: "Daily/Life in Darmstadt"
 <p>카운터가 오픈되기 얼마전에 이런 통보가 내려왔다고 한다.</p>
 <p> </p>
 <p>멘탈이 바사삭,,, 무너졌다</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/ebac28c2dd7ad182e664e6e4.jpg"/></span><figcaption>정말 많이 캔슬된 비행기들. 설마 내꺼도 그렇겠어? 라고 방심했는데 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ</figcaption>
+<p><figure><span><img alt="[독일 담슈타트 교환학생] 2020/03/23 &#x27;코로나&#x27; VS &#x27;나&#x27; = 310만원? (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/ebac28c2dd7ad182e664e6e4.jpg"/></span><figcaption>정말 많이 캔슬된 비행기들. 설마 내꺼도 그렇겠어? 라고 방심했는데 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ</figcaption>
 </figure>
 </p>
 <p> </p>
@@ -63,14 +63,14 @@ legacy_original_category: "Daily/Life in Darmstadt"
 <p>진짜 답은 아시아나 직항뿐인가,, 라고 생각하며 항공편을 찾아봤다.</p>
 <p> </p>
 <p>그렇게 눈물흘리면서 2일 뒤에 있는 210만원 짜리 프랑크푸르트 - 인천 직항 비행기를 다시 구매하였다.....ㅠㅠㅠㅠㅠ</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/96bb84cd9420be00870a59e3.png"/></span><figcaption>하하핳하하하핳하하하핳ㅎㅎ하하ㅏ하하하하 피같은 내 쌩돈</figcaption>
+<p><figure><span><img alt="[독일 담슈타트 교환학생] 2020/03/23 &#x27;코로나&#x27; VS &#x27;나&#x27; = 310만원? (원문 이미지 5)" loading="lazy" src="/assets/img/legacy/96bb84cd9420be00870a59e3.png"/></span><figcaption>하하핳하하하핳하하하핳ㅎㅎ하하ㅏ하하하하 피같은 내 쌩돈</figcaption>
 </figure>
 </p>
 <p> </p>
 <p> </p>
 <p>하 더 어이없는 건 이런 상황은 항공사 측의 문제가 아니라 더 위 레벨 즉, 정부 차원의 일이기 때문에 현금으로 환불이 불가능하다는 것이었다....</p>
 <p>100만원짜리 바우처로 다시 돌려준단다... ㅎㅎㅎㅎ 아이 기뻐라</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/b920468d12a14c74c10e2146.png"/></span><figcaption>차암나~ 비행기 출발 한 시간전에 취소됐다고 메일 보내면 어쩌라고요~~ </figcaption>
+<p><figure><span><img alt="[독일 담슈타트 교환학생] 2020/03/23 &#x27;코로나&#x27; VS &#x27;나&#x27; = 310만원? (원문 이미지 6)" loading="lazy" src="/assets/img/legacy/b920468d12a14c74c10e2146.png"/></span><figcaption>차암나~ 비행기 출발 한 시간전에 취소됐다고 메일 보내면 어쩌라고요~~ </figcaption>
 </figure>
 </p>
 <p> </p>
@@ -86,7 +86,7 @@ legacy_original_category: "Daily/Life in Darmstadt"
 <p>마지막이라고 담슈타트 중앙역 사진도 찍고 막 그랬는데,,, </p>
 <p> </p>
 <p>이제 남은 2일동안은 다시 뭘하지?? 라는 생각을 하며 공항버스를 타러 갔다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/afb5310f5797e55bb6dc0541.png"/></span></figure>
+<p><figure><span><img alt="[독일 담슈타트 교환학생] 2020/03/23 &#x27;코로나&#x27; VS &#x27;나&#x27; = 310만원? (원문 이미지 7)" loading="lazy" src="/assets/img/legacy/afb5310f5797e55bb6dc0541.png"/></span></figure>
 </p>
 <p> </p>
 <p>그렇게 기숙사에 도착을 하고 열쇠를 반납한다고 우편함에 넣었던 것이 기억에 났다.</p>
@@ -95,14 +95,14 @@ legacy_original_category: "Daily/Life in Darmstadt"
 <p> </p>
 <p>우편함에 넣은 열쇠는 정말 고맙게도 스티븐과 스티븐 룸메가 도와줘서 다행히 꺼낼 수 있었다.</p>
 <p>젓가락이랑 테이프 사용해서 겨우겨우 꺼냄!</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/eadbc01a8d268dba02f7b9ef.png"/></span><figcaption>착한 스티븐과 스티븐 룸메 ㅠㅠ</figcaption>
+<p><figure><span><img alt="[독일 담슈타트 교환학생] 2020/03/23 &#x27;코로나&#x27; VS &#x27;나&#x27; = 310만원? (원문 이미지 8)" loading="lazy" src="/assets/img/legacy/eadbc01a8d268dba02f7b9ef.png"/></span><figcaption>착한 스티븐과 스티븐 룸메 ㅠㅠ</figcaption>
 </figure>
 </p>
 <p> </p>
 <p> </p>
 <p>저녁먹을게 없다고 말했더니 신라면 주는 스티븐,,,,</p>
 <p>밀크티까지,,,,, 진짜 너무 착하다...</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/5e92847216ce529511bb530c.png"/></span><figcaption>이 와중에 신라면 밀크티 존맛탱,,, ㅠㅠㅠㅠㅠㅠㅠㅠ</figcaption>
+<p><figure><span><img alt="[독일 담슈타트 교환학생] 2020/03/23 &#x27;코로나&#x27; VS &#x27;나&#x27; = 310만원? (원문 이미지 9)" loading="lazy" src="/assets/img/legacy/5e92847216ce529511bb530c.png"/></span><figcaption>이 와중에 신라면 밀크티 존맛탱,,, ㅠㅠㅠㅠㅠㅠㅠㅠ</figcaption>
 </figure>
 </p>
 <p> </p>

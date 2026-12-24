@@ -13,7 +13,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <div class="legacy-article">
 <h3><b>[월드프렌즈 ICT 봉사단] 04. 월드프렌즈 ICT 봉사단, 몽골 울란바토르에서 개발을 시작하다!</b></h3>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/a14170867901e7f5986a5469.jpg"/></span><figcaption>몽골 친구들과 개발 시작!</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 04. 월드프렌즈 ICT 봉사단, 몽골 울란바토르에서 개발을 시작하다! (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/a14170867901e7f5986a5469.jpg"/></span><figcaption>몽골 친구들과 개발 시작!</figcaption>
 </figure>
 </p>
 <p> </p>
@@ -30,7 +30,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>한국어를 나보다 잘한다.ㅎㅎ</p>
 <p>그래서 다른 몽골친구들과 소통하는데 크게 문제되지 않았다.</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/ea4aa7a0b9dbb0c5a43e2273.jpg"/></span><figcaption>점심으로 먹은 짜빠게티</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 04. 월드프렌즈 ICT 봉사단, 몽골 울란바토르에서 개발을 시작하다! (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/ea4aa7a0b9dbb0c5a43e2273.jpg"/></span><figcaption>점심으로 먹은 짜빠게티</figcaption>
 </figure>
 </p>
 <p> </p>
@@ -40,7 +40,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p>짱맛!</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/eee925d74ce48c35e8e61b19.jpg"/></span><figcaption>코이카 교육!</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 04. 월드프렌즈 ICT 봉사단, 몽골 울란바토르에서 개발을 시작하다! (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/eee925d74ce48c35e8e61b19.jpg"/></span><figcaption>코이카 교육!</figcaption>
 </figure>
 </p>
 <p> </p>
@@ -49,7 +49,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>그렇게 현지 교육 들으러 코이카로 고고~</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/e3ee1c19456bc68c3a835df0.jpg"/></span><figcaption>멋진 벽화</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 04. 월드프렌즈 ICT 봉사단, 몽골 울란바토르에서 개발을 시작하다! (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/e3ee1c19456bc68c3a835df0.jpg"/></span><figcaption>멋진 벽화</figcaption>
 </figure>
 </p>
 <p>코이카 맞은편에 멋진 울란바토르 벽화 발견</p>
@@ -57,7 +57,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/71c56f8d10cb7c81941c6c0b.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/e12f1d2c1984789b743fd845.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 04. 월드프렌즈 ICT 봉사단, 몽골 울란바토르에서 개발을 시작하다! (원문 이미지 5)" loading="lazy" src="/assets/img/legacy/71c56f8d10cb7c81941c6c0b.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 04. 월드프렌즈 ICT 봉사단, 몽골 울란바토르에서 개발을 시작하다! (원문 이미지 6)" loading="lazy" src="/assets/img/legacy/e12f1d2c1984789b743fd845.jpg"/></span></div>
 <figcaption>서울 거리...??</figcaption>
 </figure>
 </p>
@@ -69,7 +69,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/e31bed375b1c88ff3c3ee921.jpg"/></span><figcaption>칭기즈칸 광장</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 04. 월드프렌즈 ICT 봉사단, 몽골 울란바토르에서 개발을 시작하다! (원문 이미지 7)" loading="lazy" src="/assets/img/legacy/e31bed375b1c88ff3c3ee921.jpg"/></span><figcaption>칭기즈칸 광장</figcaption>
 </figure>
 </p>
 <p> </p>

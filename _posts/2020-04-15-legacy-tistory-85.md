@@ -30,7 +30,7 @@ legacy_original_category: "IT/알고리즘"
 <p> </p>
 <h4><b>Output</b></h4>
 <hr/>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/b42f36e38f81e0064e7c3dec.png"/></span></figure>
+<p><figure><span><img alt="&lt;programmers 알고리즘&gt; &quot;숫자 야구&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/b42f36e38f81e0064e7c3dec.png"/></span></figure>
 </p>
 <p> </p>
 <h4><b>생각한 아이디어</b></h4>

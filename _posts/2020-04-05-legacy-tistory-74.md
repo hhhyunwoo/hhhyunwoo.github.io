@@ -21,7 +21,7 @@ legacy_original_category: "IT/알고리즘"
 <p><span><span> </span></span></p>
 <p><span><span>Forth 코드의 연산 결과를 출력하는 프로그램을 만드시오. 만약 형식이 잘못되어 연산이 불가능한 경우 ‘error’를 출력한다.</span></span><br/> </p>
 <p><span><span>다음은 Forth 연산의 예이다.</span></span></p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/07a9e65fc8ea3a88e803ca6a.png"/></span></figure>
+<p><figure><span><img alt="&lt;SWEA알고리즘&gt; 4874번 &quot;Forth&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/07a9e65fc8ea3a88e803ca6a.png"/></span></figure>
 </p>
 <hr/>
 <p> </p>

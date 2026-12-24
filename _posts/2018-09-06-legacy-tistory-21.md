@@ -16,15 +16,15 @@ legacy_original_category: "IT/알고리즘"
 <p>앞뒤를 뒤집어도 똑같은 문자열을 팰린드롬(Palindrome)이라고 한다.</p>
 <p> </p>
 <p>문제는 이러하다. (출처 - programmers.co.kr/)</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/9d7af72cdb9e3c10520e8e83.png"/></span></figure>
-<figure><span><img alt="" loading="lazy" src="/assets/img/legacy/45184c68dc9cce1233bead8d.png"/></span></figure>
+<p><figure><span><img alt="&lt;알고리즘&gt; &quot;가장 긴 팰린드롬 찾기&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/9d7af72cdb9e3c10520e8e83.png"/></span></figure>
+<figure><span><img alt="&lt;알고리즘&gt; &quot;가장 긴 팰린드롬 찾기&quot; (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/45184c68dc9cce1233bead8d.png"/></span></figure>
 </p>
 <p> </p>
 <p>처음 봤을때 어떤 알고리즘을 써야하는지 1도 감이 안와서 그냥 무작정 해봤다. </p>
 <p> </p>
 <p>비교할 substring의 길이를 i로 잡고 쭉쭉 늘려가며 막 비교를 해보았다.</p>
 <p>i를 짝수, 홀수로 나눠서 홀수만 먼저 구현해보았다.     </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/cae75ea2c7aedaac091dec10.png"/></span></figure>
+<p><figure><span><img alt="&lt;알고리즘&gt; &quot;가장 긴 팰린드롬 찾기&quot; (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/cae75ea2c7aedaac091dec10.png"/></span></figure>
 </p>
 <p> </p>
 <p>좀 멍청한 방법이지만 그냥 다 비교해봤다.</p>
@@ -42,7 +42,7 @@ legacy_original_category: "IT/알고리즘"
 <div><span> </span></div>
 <div><span>위에서 내가 사용한 방법의 시간복잡도는 O(n^2)으로 보이는데 훨씬 좋은 방법이다.</span></div>
 <div><span> </span></div>
-<div><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/a495ba0083887137db862705.png"/></span></figure>
+<div><figure><span><img alt="&lt;알고리즘&gt; &quot;가장 긴 팰린드롬 찾기&quot; (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/a495ba0083887137db862705.png"/></span></figure>
 <p>(출처 - algospot)</p>
 <p> </p>
 <p>이러한 알고리즘은 각 문자의 중심으로 하는 팰린드롬을 사용하기 때문에 String의 길이가 짝수인 경우는 확인이 불가능하다. </p>

@@ -22,7 +22,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>어쨌든 아주 기대가 되는 여행이었다.</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/75f4f0b1f114df535a1db69b.jpg"/></span><figcaption>봉고차에서 함께 가는 여행~</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/75f4f0b1f114df535a1db69b.jpg"/></span><figcaption>봉고차에서 함께 가는 여행~</figcaption>
 </figure>
 </p>
 <p>심봉사팀과, 몽골 친구들 4명 이렇게 다 같이 해서 테를지로 향했다.</p>
@@ -34,7 +34,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/6ebc622bc9a33c82ce931cf9.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/53b32852588b93dab2fe8f5e.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/6ebc622bc9a33c82ce931cf9.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/53b32852588b93dab2fe8f5e.jpg"/></span></div>
 <figcaption>창 밖으로 보이는 몽골 풍경</figcaption>
 </figure>
 </p>
@@ -50,7 +50,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 진짜 몽골이야!!</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/e0f2f8a21c3f164915d7e003.jpg"/></span><figcaption>그림같은 장면!</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/e0f2f8a21c3f164915d7e003.jpg"/></span><figcaption>그림같은 장면!</figcaption>
 </figure>
 </p>
 <p>테를지 국립공원 안쪽으로 들어가다보면 이제 게르들이 많이 보이기 시작한다.</p>
@@ -59,7 +59,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/e976cd032822ed914574f11a.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/a729982064352110ec7cb930.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 5)" loading="lazy" src="/assets/img/legacy/e976cd032822ed914574f11a.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 6)" loading="lazy" src="/assets/img/legacy/a729982064352110ec7cb930.jpg"/></span></div>
 <figcaption>너 좀 즐거워 보인다 ㅎㅎ</figcaption>
 </figure>
 </p>
@@ -67,7 +67,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/f6559457de7138b0eb1b6c19.jpg"/></span><figcaption>우리가 하룻밤 묵게된 캠프</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 7)" loading="lazy" src="/assets/img/legacy/f6559457de7138b0eb1b6c19.jpg"/></span><figcaption>우리가 하룻밤 묵게된 캠프</figcaption>
 </figure>
 </p>
 <p>교수님들의 추천? 을 통해서 예약하게 된 바트칸 캠프이다.</p>
@@ -82,7 +82,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/e5c37a1acfaa7dbc48875cfb.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/a2fda96053b910f8de5b2236.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 8)" loading="lazy" src="/assets/img/legacy/e5c37a1acfaa7dbc48875cfb.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 9)" loading="lazy" src="/assets/img/legacy/a2fda96053b910f8de5b2236.jpg"/></span></div>
 <figcaption>우리 게르!</figcaption>
 </figure>
 </p>
@@ -106,7 +106,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>처음에는 좀 무서워서 제대로 못탔지만 몽골친구한테 많이 배워서 두번째 탈 때는 좀 달려봤다.</p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/112d706093001759d2ceb170.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/0560d7a0622a97ce27b6a9db.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 10)" loading="lazy" src="/assets/img/legacy/112d706093001759d2ceb170.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 11)" loading="lazy" src="/assets/img/legacy/0560d7a0622a97ce27b6a9db.jpg"/></span></div>
 <figcaption>승마장이다. 말이 엄청 많다.</figcaption>
 </figure>
 </p>
@@ -117,19 +117,19 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/e202b8836763dd48b8bfa3f7.png"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/cffadd6815026106206091bd.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 12)" loading="lazy" src="/assets/img/legacy/e202b8836763dd48b8bfa3f7.png"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 13)" loading="lazy" src="/assets/img/legacy/cffadd6815026106206091bd.jpg"/></span></div>
 <figcaption>말타기 르스기릿!!!!</figcaption>
 </figure>
 </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/ed9742838f53e53b389d39c0.png"/></span><figcaption>비는 오지만 씐나~</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 14)" loading="lazy" src="/assets/img/legacy/ed9742838f53e53b389d39c0.png"/></span><figcaption>비는 오지만 씐나~</figcaption>
 </figure>
 </p>
 <p>저기 체크셔츠 입으신 분은 승마장에서 일하시는 분이다.</p>
 <p>우리를 도와 주셨다!</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/608e50ff456eab811ae682df.jpg"/></span><figcaption>말타기 1인칭 시점</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 15)" loading="lazy" src="/assets/img/legacy/608e50ff456eab811ae682df.jpg"/></span><figcaption>말타기 1인칭 시점</figcaption>
 </figure>
 </p>
 <p>아주 튼실한 말을 골랐다. </p>
@@ -137,18 +137,18 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/21a3c1e3ce58f171bdb37b4c.png"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/922098eddfdc0f4681b34471.png"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 16)" loading="lazy" src="/assets/img/legacy/21a3c1e3ce58f171bdb37b4c.png"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 17)" loading="lazy" src="/assets/img/legacy/922098eddfdc0f4681b34471.png"/></span></div>
 <figcaption>다 함께 말타기~ (부분 모자이크가 안되니깐 좀 이상하다 ㅜㅜ)</figcaption>
 </figure>
 </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/c1728c4bf69d23da8ee861d7.png"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/cf7c1dd3bcf3743f00dec72d.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 18)" loading="lazy" src="/assets/img/legacy/c1728c4bf69d23da8ee861d7.png"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 19)" loading="lazy" src="/assets/img/legacy/cf7c1dd3bcf3743f00dec72d.jpg"/></span></div>
 <figcaption>단체 샷 찰칵</figcaption>
 </figure>
 </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/2ddee4712aeda96d60556a9b.png"/></span><figcaption>몽골 말 친구들</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 20)" loading="lazy" src="/assets/img/legacy/2ddee4712aeda96d60556a9b.png"/></span><figcaption>몽골 말 친구들</figcaption>
 </figure>
 </p>
 <p>확실히 몽골 쪽 말들이 작긴했다.</p>
@@ -157,24 +157,24 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/5c15a98161b84e7ee37464c7.jpg"/></span><figcaption>??? : 짱 잼써요 따봉!</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 21)" loading="lazy" src="/assets/img/legacy/5c15a98161b84e7ee37464c7.jpg"/></span><figcaption>??? : 짱 잼써요 따봉!</figcaption>
 </figure>
 </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/ec83a058e4887838811719b7.png"/></span><figcaption>막 이렇게 말이 혼자 물마시려고 고개를 숙일 때 조심해야한다.</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 22)" loading="lazy" src="/assets/img/legacy/ec83a058e4887838811719b7.png"/></span><figcaption>막 이렇게 말이 혼자 물마시려고 고개를 숙일 때 조심해야한다.</figcaption>
 </figure>
 </p>
 <p>줄을 잘 잡고 있던가 놓아주던가 해야지 힘을 안주고 있으면 말 힘에 끌려서 앞으로 넘어진다. </p>
 <p>조심해야함!!</p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/fa780bee2ec3de893df86f46.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/5e6e8ba24244f87593b8199f.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 23)" loading="lazy" src="/assets/img/legacy/fa780bee2ec3de893df86f46.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 24)" loading="lazy" src="/assets/img/legacy/5e6e8ba24244f87593b8199f.jpg"/></span></div>
 <figcaption>비가 오다가 안오다가~</figcaption>
 </figure>
 </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/2302f7315efa843b639dbaf6.jpg"/></span></figure>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 25)" loading="lazy" src="/assets/img/legacy/2302f7315efa843b639dbaf6.jpg"/></span></figure>
 </p>
 <p> </p>
 <p> </p>
@@ -191,24 +191,24 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <h4>츄! 츄! </h4>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/3d58325d0e7000526fb59b65.jpg"/></span><figcaption>크 진짜 좋구먼~</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 26)" loading="lazy" src="/assets/img/legacy/3d58325d0e7000526fb59b65.jpg"/></span><figcaption>크 진짜 좋구먼~</figcaption>
 </figure>
 </p>
 <p>말타기 끝나고 다시 숙소로~</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/4dadd97c2c37a16e6e4a1dbf.jpg"/></span><figcaption>이렇게 장작을 넣어주신다.</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 27)" loading="lazy" src="/assets/img/legacy/4dadd97c2c37a16e6e4a1dbf.jpg"/></span><figcaption>이렇게 장작을 넣어주신다.</figcaption>
 </figure>
 </p>
 <p>밤이 되면 굉장히 춥기 때문에 장작을 넣어주시고 따땃하게 잘 수 있었다.</p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/bd0e1602b189bb07916a6fb4.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/ff3bf04497645febfe3026cc.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 28)" loading="lazy" src="/assets/img/legacy/bd0e1602b189bb07916a6fb4.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 29)" loading="lazy" src="/assets/img/legacy/ff3bf04497645febfe3026cc.jpg"/></span></div>
 <figcaption>굴뚝으로 연기가 나간다.</figcaption>
 </figure>
 </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/7b835b8b3392d559a8dccd65.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/d2553e21e24f7da8643e4286.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 30)" loading="lazy" src="/assets/img/legacy/7b835b8b3392d559a8dccd65.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 31)" loading="lazy" src="/assets/img/legacy/d2553e21e24f7da8643e4286.jpg"/></span></div>
 <figcaption>저녁 식사시간~</figcaption>
 </figure>
 </p>
@@ -221,12 +221,12 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>저게 양고긴지 소고긴지 기억은 안나지만 배부르게 먹었음!</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/a0bdf38b2d4c1b008b03f935.jpg"/></span><figcaption>몽골과 한국.. 그 사이...</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 32)" loading="lazy" src="/assets/img/legacy/a0bdf38b2d4c1b008b03f935.jpg"/></span><figcaption>몽골과 한국.. 그 사이...</figcaption>
 </figure>
 </p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/8c742998085ebbc397d75be2.jpg"/></span><figcaption>밥 묵고 배구도 한판 하고~</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 33)" loading="lazy" src="/assets/img/legacy/8c742998085ebbc397d75be2.jpg"/></span><figcaption>밥 묵고 배구도 한판 하고~</figcaption>
 </figure>
 </p>
 <p>몽골은 신기하게 축구는 잘 안한다고 한다.</p>
@@ -236,7 +236,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>농구도 진짜 잘해!!</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/0e2030b715c33775faeb5f23.jpg"/></span><figcaption>별도 좀 찍어봤는데... ㅎㅎ</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 34)" loading="lazy" src="/assets/img/legacy/0e2030b715c33775faeb5f23.jpg"/></span><figcaption>별도 좀 찍어봤는데... ㅎㅎ</figcaption>
 </figure>
 </p>
 <p>날씨가 별로 안좋아서 ㅜㅜㅜ</p>
@@ -248,7 +248,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>아니 한국 외갓집가서 본 별이 더 많이 보인 것 같기도하고??? ㅋㅋㅋㅋㅋㅋㅋㅋㅋ</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/11b7cfc6497586b1ccf71ef9.png"/></span><figcaption>마지막은 역시 파뤼타임~</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기) (원문 이미지 35)" loading="lazy" src="/assets/img/legacy/11b7cfc6497586b1ccf71ef9.png"/></span><figcaption>마지막은 역시 파뤼타임~</figcaption>
 </figure>
 </p>
 <p>마지막은 역시 파티지</p>

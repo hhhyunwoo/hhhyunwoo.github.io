@@ -31,7 +31,7 @@ legacy_original_category: "IT/알고리즘"
 <p> </p>
 <h4><b>Output</b></h4>
 <hr/>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/496f7ec231a3086526c16090.png"/></span></figure>
+<p><figure><span><img alt="&lt;programmers 알고리즘&gt; &quot;타겟 넘버&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/496f7ec231a3086526c16090.png"/></span></figure>
 </p>
 <p> </p>
 <h4><b>생각한 아이디어</b></h4>

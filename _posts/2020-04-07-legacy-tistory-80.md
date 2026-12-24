@@ -15,10 +15,10 @@ legacy_original_category: "IT/알고리즘"
 <hr/>
 <p><span><span><span>사다리 게임이 지겨워진 알고리즘 반 학생들이 새로운 게임을 만들었다. 가위바위보가 그려진 카드를 이용해 토너먼트로 한 명을 뽑는 것이다</span><span>.<span> </span></span><span>게임 룰은 다음과 같다.</span></span></span></p>
 <p><span><span><span>1번부터<span> </span></span><span>N</span><span>번까지<span> </span></span><span>N</span><span>명의 학생이</span><span><span> </span>N</span><span>장의 카드를 나눠 갖는다</span><span>.<span> </span></span><span>전체를 두 개의 그룹으로 나누고</span><span>,<span> </span></span><span>그룹의 승자끼리 카드를 비교해서 이긴 사람이 최종 승자가 된다</span><span>.</span><br/><br/><span>그룹의 승자는 그룹 내부를 다시 두 그룹으로 나눠 뽑는데</span><span>, i</span><span>번부터<span> </span></span><span>j</span><span>번까지 속한 그룹은 파이썬 연산으로 다음처럼 두개로 나눈다.</span></span></span><br/><br/></p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/d2701bfbf6e37037dd15b5f9.png"/></span></figure>
+<p><figure><span><img alt="&lt;SWEA알고리즘&gt; 4880번 &quot;토너먼트 카드게임&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/d2701bfbf6e37037dd15b5f9.png"/></span></figure>
 </p>
 <p><br/><br/><span><span><span>두 그룹이 각각 1명이 되면 양 쪽의 카드를 비교해 승자를 가리고</span><span>,<span> </span></span><span>다시 더 큰 그룹의 승자를 뽑는 방식이다</span><span>.</span><br/><br/><span>다음은<span> </span></span><span>4</span><span>명이 카드를 비교하는 경우로</span><span>,<span> </span></span><span>숫자<span> </span></span><span>1</span><span>은 가위</span><span>, 2</span><span>는 바위</span><span>, 3</span><span>은 보를 나타낸다</span><span>.<span> </span></span><span>만약 같은 카드인 경우 편의상 번호가 작은 쪽을 승자로 하고</span><span>,<span> </span></span><span>처음 선택한 카드는 바꾸지 않는다.</span></span></span></p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/8f67b6d1a029700b8afb25ee.png"/></span></figure>
+<p><figure><span><img alt="&lt;SWEA알고리즘&gt; 4880번 &quot;토너먼트 카드게임&quot; (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/8f67b6d1a029700b8afb25ee.png"/></span></figure>
 </p>
 <p><br/><span><span><span>N명이 학생들이 카드를 골랐을 때<span> </span></span><span>1</span><span>등을 찾는 프로그램을 만드시오.</span></span></span></p>
 <p> </p>

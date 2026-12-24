@@ -29,7 +29,7 @@ legacy_original_category: "IT/알고리즘"
 <h4><b>Output</b></h4>
 <hr/>
 <p><span>첫째 줄에 계산기를 누르는 최소 횟수를 출력한다.</span><b></b></p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/d68b3e5d4a2c0e69ea79c931.png"/></span></figure>
+<p><figure><span><img alt="&lt;알고리즘&gt; 2200번 &quot;계산기 &quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/d68b3e5d4a2c0e69ea79c931.png"/></span></figure>
 </p>
 <p> </p>
 <p> </p>

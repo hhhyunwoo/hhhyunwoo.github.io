@@ -15,7 +15,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p>맛있게 한식먹고 우린 자이승으로 갔다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/83cb1a01b21a73baa94d4f95.png"/></span><figcaption>출처 : https://m.blog.naver.com/PostView.nhn?blogId=tiarabibi&amp;logNo=221187805756&amp;proxyReferer=https%3A%2F%2Fwww.google.com%2F</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 06. 몽골 현지 친구들이 시켜주는 울란바토르 투어 2편 (feat. 양고기 허르헉) (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/83cb1a01b21a73baa94d4f95.png"/></span><figcaption>출처 : https://m.blog.naver.com/PostView.nhn?blogId=tiarabibi&amp;logNo=221187805756&amp;proxyReferer=https%3A%2F%2Fwww.google.com%2F</figcaption>
 </figure>
 </p>
 <p>자이승 사진을 못찍어서 퍼왔음.. ㅎㅎ</p>
@@ -25,14 +25,14 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>그냥 경치는 끝내줬음!!</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/c7a0a559f458fccc831f336d.jpg"/></span><figcaption>꺄 경치좋아용</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 06. 몽골 현지 친구들이 시켜주는 울란바토르 투어 2편 (feat. 양고기 허르헉) (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/c7a0a559f458fccc831f336d.jpg"/></span><figcaption>꺄 경치좋아용</figcaption>
 </figure>
 </p>
 <p>울란바토르가 한눈에 다 보이는 곳!!</p>
 <p> </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/6b50c559f15fe490259d55be.png"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/1cebaa344e26a296f8eb5515.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 06. 몽골 현지 친구들이 시켜주는 울란바토르 투어 2편 (feat. 양고기 허르헉) (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/6b50c559f15fe490259d55be.png"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 06. 몽골 현지 친구들이 시켜주는 울란바토르 투어 2편 (feat. 양고기 허르헉) (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/1cebaa344e26a296f8eb5515.jpg"/></span></div>
 <figcaption>흑마법 쓰는 중</figcaption>
 </figure>
 </p>
@@ -48,7 +48,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>어쨌든 허르헉 첫경험!!@!</p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/c1b8439280cf1ac0d7ded17d.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/2949292f201c0e0687a31a3a.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 06. 몽골 현지 친구들이 시켜주는 울란바토르 투어 2편 (feat. 양고기 허르헉) (원문 이미지 5)" loading="lazy" src="/assets/img/legacy/c1b8439280cf1ac0d7ded17d.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 06. 몽골 현지 친구들이 시켜주는 울란바토르 투어 2편 (feat. 양고기 허르헉) (원문 이미지 6)" loading="lazy" src="/assets/img/legacy/2949292f201c0e0687a31a3a.jpg"/></span></div>
 <figcaption>대망의 허르헉!</figcaption>
 </figure>
 </p>
@@ -64,7 +64,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p>어쨌든 재밌는 경험이었다 ㅋㅋㅋㅋ</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/02023f9278a2d72627f7ec6a.jpg"/></span><figcaption>아이수크림</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 06. 몽골 현지 친구들이 시켜주는 울란바토르 투어 2편 (feat. 양고기 허르헉) (원문 이미지 7)" loading="lazy" src="/assets/img/legacy/02023f9278a2d72627f7ec6a.jpg"/></span><figcaption>아이수크림</figcaption>
 </figure>
 </p>
 <p>마무리는 젤라또~</p>

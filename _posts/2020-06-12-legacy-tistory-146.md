@@ -36,7 +36,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>우리 팀은 심봉사 팀보다 일주일 더 빨리와서 지냈다.</p>
 <p>그렇게 일주일이 지나고 심봉사팀이 드디어 도착했다!.</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/a382b2857447eae68cf0c655.png"/></span><figcaption>저녁먹고 찍은 첫 단체 사진</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 09. 새로운 문화팀 &#x27;心봉사팀&#x27; 도착 그리고 몽골에서의 일상 + 몽골 헬스장. (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/a382b2857447eae68cf0c655.png"/></span><figcaption>저녁먹고 찍은 첫 단체 사진</figcaption>
 </figure>
 </p>
 <p> </p>
@@ -51,7 +51,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>조금 더 비싸긴 했지만 아주 쾌적했다.</p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/4594ad300f17e2bd1586ac21.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/5b7be4e71154fdaf5ac0d097.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 09. 새로운 문화팀 &#x27;心봉사팀&#x27; 도착 그리고 몽골에서의 일상 + 몽골 헬스장. (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/4594ad300f17e2bd1586ac21.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 09. 새로운 문화팀 &#x27;心봉사팀&#x27; 도착 그리고 몽골에서의 일상 + 몽골 헬스장. (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/5b7be4e71154fdaf5ac0d097.jpg"/></span></div>
 <figcaption>새로운 집에서 스때끼</figcaption>
 </figure>
 </p>
@@ -59,13 +59,13 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>새로운 집에서 스테이크를 구워먹었다.</p>
 <p>집 바로앞에 큰 마트도 있어서 아주 편리했다.</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/e8c45e92f0ca8a9fd3bbcb27.png"/></span><figcaption>와인이랑 치즈도 ~</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 09. 새로운 문화팀 &#x27;心봉사팀&#x27; 도착 그리고 몽골에서의 일상 + 몽골 헬스장. (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/e8c45e92f0ca8a9fd3bbcb27.png"/></span><figcaption>와인이랑 치즈도 ~</figcaption>
 </figure>
 </p>
 <p>와인이랑 치즈도 먹어봤다.</p>
 <p>치즈 잘못 골라서 너무 냄새나서 못먹겠더라 ㅎㅎ</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/3cf4c5471b2d57004213a1cb.jpg"/></span><figcaption>첫 단체 사진</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 09. 새로운 문화팀 &#x27;心봉사팀&#x27; 도착 그리고 몽골에서의 일상 + 몽골 헬스장. (원문 이미지 5)" loading="lazy" src="/assets/img/legacy/3cf4c5471b2d57004213a1cb.jpg"/></span><figcaption>첫 단체 사진</figcaption>
 </figure>
 </p>
 <p>몽골 친구들이 우리 함께찍은 사진으로 카드를 만들어서 줬다 ㅠㅠㅠ</p>
@@ -79,7 +79,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ</p>
 <p>몽골와서도 헬스는 포기할 수 없지!</p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/e15d851ea0d8164eccec2ee9.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/c8045282c34c5891fa480cdc.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 09. 새로운 문화팀 &#x27;心봉사팀&#x27; 도착 그리고 몽골에서의 일상 + 몽골 헬스장. (원문 이미지 6)" loading="lazy" src="/assets/img/legacy/e15d851ea0d8164eccec2ee9.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 09. 새로운 문화팀 &#x27;心봉사팀&#x27; 도착 그리고 몽골에서의 일상 + 몽골 헬스장. (원문 이미지 7)" loading="lazy" src="/assets/img/legacy/c8045282c34c5891fa480cdc.jpg"/></span></div>
 <figcaption>간단하게 있을건 다 있다</figcaption>
 </figure>
 </p>

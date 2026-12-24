@@ -22,7 +22,7 @@ legacy_original_category: "IT/알고리즘"
 <h4><b>문제 조건</b></h4>
 <hr/>
 <p>심심했던 무지와 콘은 TV를 보다가, 대한민국 선수단이 실시간으로 출전하고 있는 경기를 보게 되었다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/62b45b76ca3f79dcf6c32576.png"/></span></figure>
+<p><figure><span><img alt="&lt;백준 알고리즘&gt; 15997번 &quot;승부 예측&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/62b45b76ca3f79dcf6c32576.png"/></span></figure>
 </p>
 <p>지금 보고 있는 경기는 조별리그가 진행 중인데, 대한민국이 속한 조는 총 4개 국가가 참가하여 경기가 진행되고 있다.</p>
 <p>조별리그의 규칙은 다음과 같다.</p>
@@ -53,7 +53,7 @@ legacy_original_category: "IT/알고리즘"
 <p>즉, 3^6 번의 케이스를 모두 계산한 다음에 그에 해당하는 확률을 계산해서 나타내는 것이다.</p>
 <p> </p>
 <p>확률과 통계를 배웠는데도 좀 헷갈리는 부분이었다. ㅎㅎ</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/74a363a18388317df9ae0179.png"/></span></figure>
+<p><figure><span><img alt="&lt;백준 알고리즘&gt; 15997번 &quot;승부 예측&quot; (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/74a363a18388317df9ae0179.png"/></span></figure>
 </p>
 <p>다시 말해서 이런 식으로 모든 케이스를 계산한다는 말이다.</p>
 <p> </p>

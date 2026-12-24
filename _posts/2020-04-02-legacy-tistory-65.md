@@ -13,7 +13,7 @@ legacy_original_category: "IT/알고리즘"
 <div class="legacy-article">
 <h4><b>문제 조건</b></h4>
 <hr/>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/00a661e61e794829e6162997.png"/></span></figure>
+<p><figure><span><img alt="&lt;SWEA알고리즘&gt; 4839번 &quot;이진 탐색&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/00a661e61e794829e6162997.png"/></span></figure>
 </p>
 <p> </p>
 <h4><b>Input</b></h4>

@@ -13,14 +13,14 @@ legacy_original_category: "Daily/Life in Darmstadt"
 <div class="legacy-article">
 <p>[독일 교환학생 일기] <br/>17/03/2020 <br/>담슈타트 Herrngarten에서 coldplay "Hymn for the weekend" 들으며 쓰는 글 </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/4e068c27d956201fed290349.jpg"/></span><figcaption>봄은 오는데 왜 코로나랑 같이 오는거야!!! 슬프게,, ,ㅠㅠㅠ</figcaption>
+<p><figure><span><img alt="[독일 담슈타트 교환학생] 17/03/2020 코로나와 함께 찾아온 위기 (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/4e068c27d956201fed290349.jpg"/></span><figcaption>봄은 오는데 왜 코로나랑 같이 오는거야!!! 슬프게,, ,ㅠㅠㅠ</figcaption>
 </figure>
 </p>
 <p><br/>집을 떠난지 벌써 한 달이 다 되어 간다. 한 주간의 아이슬란드 &amp; 프랑크푸르트 여행. 담슈타트에서의 3주 생활. <br/><br/>2월달에 유럽으로 왔을 때는 아 코로나 여파가 심해지기 전에 잘 나왔다 라는 생각을 했다.  <br/>딱 2주 후 아시아 대륙이 아닌 다른 대륙들에도 엄청난 속도로 코로나가 퍼지기 시작했다.  <br/><br/>코로나 여파로 아무것도 안하기 시작한지 3일 쯤 된것 같다. 몇 몇의 교환학생 친구들은 자국으로 돌아가기 시작했고 나와 다른 친구들은 남기로 결심하였다. <br/><br/>코로나, 분명히 무서운 질병이고 많은 사람들에게 피해를 주었다. </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/e8a337c4f09b06620af2b032.png"/></span><figcaption>호수에 오리가 돌아다닌다. 그냥 오리도 아니고 엄청 커요!!!</figcaption>
+<p><figure><span><img alt="[독일 담슈타트 교환학생] 17/03/2020 코로나와 함께 찾아온 위기 (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/e8a337c4f09b06620af2b032.png"/></span><figcaption>호수에 오리가 돌아다닌다. 그냥 오리도 아니고 엄청 커요!!!</figcaption>
 </figure>
-<figure><span><img alt="" loading="lazy" src="/assets/img/legacy/0ac6af7a15e9f34e9b2277e3.jpg"/></span></figure>
+<figure><span><img alt="[독일 담슈타트 교환학생] 17/03/2020 코로나와 함께 찾아온 위기 (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/0ac6af7a15e9f34e9b2277e3.jpg"/></span></figure>
 </p>
 <p><br/>하지만 독일의 풍경. </p>
 <p>히히 너무 아름답기만 하다. </p>
@@ -38,7 +38,7 @@ legacy_original_category: "Daily/Life in Darmstadt"
 <p>지금 공원에서도 얼굴 탈 까봐 그늘을 찾고 햇볕을 가리는 나와는 달리 그런 부분에 전혀 신경쓰지 않는 서양 사람들.  <br/><br/>참 신기한 현상이다. <br/><br/></p>
 <p> </p>
 <p>이런 부분을 생각한다면 참 신기하다. 우리는 하나의 지구촌에 살지만 매우 다른 환경에서 사는 것 같다.  <br/><br/><br/>어쨌든 가장 슬픈 부분은 내일부터 헬스장이 문을 닫는다는 것이다.... ㅎㅎ <br/><br/></p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/b9a86ba473fd8580aa542c3a.png"/></span><figcaption>Wenn du zu schwach bist um deine Gewichte zuruckzulegen, dann kontaktiere bitte unser Personal, die Madchen helfen dir gerne..</figcaption>
+<p><figure><span><img alt="[독일 담슈타트 교환학생] 17/03/2020 코로나와 함께 찾아온 위기 (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/b9a86ba473fd8580aa542c3a.png"/></span><figcaption>Wenn du zu schwach bist um deine Gewichte zuruckzulegen, dann kontaktiere bitte unser Personal, die Madchen helfen dir gerne..</figcaption>
 </figure>
 </p>
 <p><br/>ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 멋진 글인 줄 알고 찍어와서 해석했는데, </p>

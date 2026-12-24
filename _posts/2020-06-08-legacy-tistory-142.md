@@ -43,7 +43,7 @@ legacy_original_category: "IT/알고리즘"
 <p><b><i><u>&lt;주의할 점&gt;</u></i></b></p>
 <p>1. 움직인 후에 R과 B가 같은 위치에 있는 경우</p>
 <p>-&gt;</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/ab2aa35ff627fb8905f8667a.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; &lt;삼성기출문제&gt; 13460번 &quot;구슬 탈출2&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/ab2aa35ff627fb8905f8667a.png"/></span></figure>
 </p>
 <p>직관적으로 케이스바이 케이스로 구현했다.</p>
 <p>좀 더럽긴하다...</p>
@@ -52,7 +52,7 @@ legacy_original_category: "IT/알고리즘"
 <p>2. R과 B가 함께 움직여야함.</p>
 <p>-&gt; 이 부분 같은 경우는 먼저 움직였다.</p>
 <p>그리고 움직인 결과를 가지고 1번과 같이 케이스를 나눈 다음에 조금씩 움직여주었다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/0b63a194af6e26a78ba17b54.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; &lt;삼성기출문제&gt; 13460번 &quot;구슬 탈출2&quot; (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/0b63a194af6e26a78ba17b54.png"/></span></figure>
 </p>
 <p>이렇게 방향으로 먼저 다 움직인 다음에 flag로 구분을 해주었다.</p>
 <p>만약 flag가 R이라면 빨간색 공만 빠진 경우</p>

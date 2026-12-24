@@ -16,7 +16,7 @@ legacy_original_category: "IT/알고리즘"
 <h4> </h4>
 <h4><b>문제 조건</b></h4>
 <hr/>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/9e30f5427a238f8109b0827e.png"/></span></figure>
+<p><figure><span><img alt="&lt;SWEA 알고리즘&gt; 4835번 &quot;구간합 구하기&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/9e30f5427a238f8109b0827e.png"/></span></figure>
 </p>
 <h4><b>Input</b></h4>
 <hr/>

@@ -28,7 +28,7 @@ legacy_original_category: "IT/알고리즘"
 <p> </p>
 <h4><b>Output</b></h4>
 <hr/>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/e7ff96c6a443d4543b3f5d0a.png"/></span></figure>
+<p><figure><span><img alt="&lt;programmers 알고리즘&gt; &quot;N으로 표현&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/e7ff96c6a443d4543b3f5d0a.png"/></span></figure>
 </p>
 <p> </p>
 <h4><b>생각한 아이디어</b></h4>

@@ -24,7 +24,7 @@ legacy_original_category: "IT/알고리즘"
 <p><span><span><span> </span></span></span></p>
 <p><b><span><span><span>[</span></span><span><span>예시</span></span><span><span>]</span></span></span></b></p>
 <p><span><span><span>[Figure 1]<span> </span></span></span><span><span>과 같이</span></span><span><span><span> </span>[3,5,3,7,9]</span></span><span><span>가 적힌 숫자판과</span></span><span><span><span> </span>[‘+’ 2</span></span><span><span>개</span></span><span><span>, ‘-‘ 1</span></span><span><span>개</span></span><span><span>, ‘/’ 1</span></span><span><span>개</span></span><span><span>]</span></span><span><span>의 연산자 카드가 주어진 경우를 생각해보자</span></span><span><span>.</span></span></span></p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/c742bf48ada93d0303d316b6.png"/></span></figure>
+<p><figure><span><img alt="&lt;SWEA알고리즘&gt; 4008번 &quot;숫자 만들기&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/c742bf48ada93d0303d316b6.png"/></span></figure>
 </p>
 <p><b><span><span><span>[Figure 1]</span></span></span></b></p>
 <p><span><span><span> </span></span></span></p>

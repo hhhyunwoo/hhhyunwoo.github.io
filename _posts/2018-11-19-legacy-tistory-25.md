@@ -14,16 +14,16 @@ legacy_original_category: "Daily"
 <p>18.11.18 &lt;dlwlrma&gt; 아이유 서울 콘서트 후기</p>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/8ba981e4cf0df5a1752d29d4.jpg"/></span><figcaption>올림픽 체조경기장!!! 갠적으로 이번 콘서트 제목, 연출 진짜 전부 취저다... ㅠㅠ</figcaption>
+<p><figure><span><img alt="18.11.18 &lt;dlwlrma&gt; 아이유 서울 콘서트 후기!! (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/8ba981e4cf0df5a1752d29d4.jpg"/></span><figcaption>올림픽 체조경기장!!! 갠적으로 이번 콘서트 제목, 연출 진짜 전부 취저다... ㅠㅠ</figcaption>
 </figure>
-<figure><span><img alt="" loading="lazy" src="/assets/img/legacy/275eba23c8f39ccd3ebc910f.jpg"/></span><figcaption>1만2천명 수용인데 시야가 정말 정말 좋았다.. ㅎㅎㅎㅎ 그래도 담에는 플로어를 노리는걸로..</figcaption>
+<figure><span><img alt="18.11.18 &lt;dlwlrma&gt; 아이유 서울 콘서트 후기!! (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/275eba23c8f39ccd3ebc910f.jpg"/></span><figcaption>1만2천명 수용인데 시야가 정말 정말 좋았다.. ㅎㅎㅎㅎ 그래도 담에는 플로어를 노리는걸로..</figcaption>
 </figure>
-<figure><span><img alt="" loading="lazy" src="/assets/img/legacy/d5607b3f0d64d682423b8ef0.jpg"/></span></figure>
-<figure><span><img alt="" loading="lazy" src="/assets/img/legacy/9c9109905516069bca198fed.jpg"/></span><figcaption>무릎 부를땐데 너무 예뻐서 찍어봤다. ㅠㅠㅠㅠ 응원봉 보라색이랑 휴대폰 플래쉬 불빛이 섞이면서 정말 너무너무 이뻤다.!!!</figcaption>
+<figure><span><img alt="18.11.18 &lt;dlwlrma&gt; 아이유 서울 콘서트 후기!! (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/d5607b3f0d64d682423b8ef0.jpg"/></span></figure>
+<figure><span><img alt="18.11.18 &lt;dlwlrma&gt; 아이유 서울 콘서트 후기!! (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/9c9109905516069bca198fed.jpg"/></span><figcaption>무릎 부를땐데 너무 예뻐서 찍어봤다. ㅠㅠㅠㅠ 응원봉 보라색이랑 휴대폰 플래쉬 불빛이 섞이면서 정말 너무너무 이뻤다.!!!</figcaption>
 </figure>
-<figure><span><img alt="" loading="lazy" src="/assets/img/legacy/6723429202713aa284960ca9.jpg"/></span><figcaption>꺄</figcaption>
+<figure><span><img alt="18.11.18 &lt;dlwlrma&gt; 아이유 서울 콘서트 후기!! (원문 이미지 5)" loading="lazy" src="/assets/img/legacy/6723429202713aa284960ca9.jpg"/></span><figcaption>꺄</figcaption>
 </figure>
-<figure><span><img alt="" loading="lazy" src="/assets/img/legacy/62336e01e03f29c29ab463b6.jpg"/></span><figcaption>아이유 어머님께서 준비하셨다고했당!!! 1만2천분꺼 다 준비가... 대단...ㅠㅠㅠ 자리마다 하나씩 있었다!!</figcaption>
+<figure><span><img alt="18.11.18 &lt;dlwlrma&gt; 아이유 서울 콘서트 후기!! (원문 이미지 6)" loading="lazy" src="/assets/img/legacy/62336e01e03f29c29ab463b6.jpg"/></span><figcaption>아이유 어머님께서 준비하셨다고했당!!! 1만2천분꺼 다 준비가... 대단...ㅠㅠㅠ 자리마다 하나씩 있었다!!</figcaption>
 </figure>
 </p>
 <p> </p>

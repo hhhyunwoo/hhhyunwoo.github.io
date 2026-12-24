@@ -46,11 +46,11 @@ legacy_original_category: "IT/알고리즘"
 <p> </p>
 <p> </p>
 <h3><b><span>*메인함수</span></b></h3>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/02c9d90e4e6bfe4edca0225d.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 10999번 &quot;구간 합 구하기2&quot; (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/02c9d90e4e6bfe4edca0225d.png"/></span></figure>
 </p>
 <p> </p>
 <p>기본적인 입력을 받는 메인 함수이다.</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/cfb8059cba4561f4af78915f.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 10999번 &quot;구간 합 구하기2&quot; (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/cfb8059cba4561f4af78915f.png"/></span></figure>
 </p>
 <p>기본적인 트리의 크기를 가지고 트리 리스트를 구성한다.</p>
 <p>트리의 크기는 넉넉하게 X4를 해주면 가능하다.</p>
@@ -59,7 +59,7 @@ legacy_original_category: "IT/알고리즘"
 <p> </p>
 <p> </p>
 <h3><b>*init 함수 (트리 초기화)</b></h3>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/fb5393bbca321deb8dc42c01.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 10999번 &quot;구간 합 구하기2&quot; (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/fb5393bbca321deb8dc42c01.png"/></span></figure>
 </p>
 <p> </p>
 <p><span>맨처음에 tree 초기화를 수행하는 함수이다.</span></p>
@@ -67,12 +67,12 @@ legacy_original_category: "IT/알고리즘"
 <p><span>node는 최상위 노드 1부터 쭉 이어짐.</span></p>
 <p><span>(노드는 data의 인덱스와 달리 0부터 수행하지 않는다. 그 이유는 자식노드를 구할때 node*2, node*2+1 로 쉽게 접근하기 위해서이다)</span></p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/2757ed6d52729bc520e1a6ef.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 10999번 &quot;구간 합 구하기2&quot; (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/2757ed6d52729bc520e1a6ef.png"/></span></figure>
 </p>
 <p>start == end 라는 의미는 leaf노드라는 의미이다.</p>
 <p>따라서 해당 노드에 data의 값을 대입하면 된다.</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/a8621f27d173c16a87247bab.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 10999번 &quot;구간 합 구하기2&quot; (원문 이미지 5)" loading="lazy" src="/assets/img/legacy/a8621f27d173c16a87247bab.png"/></span></figure>
 </p>
 <p>Leaf 노드가 아니라면 재귀를 수행한다.</p>
 <p>재귀를 수행하고 해당 노드에는 자식노드의 값을 더해준다.</p>
@@ -80,20 +80,20 @@ legacy_original_category: "IT/알고리즘"
 <p> </p>
 <p> </p>
 <h3><b>*구간합을 구해주는 함수 Sum</b></h3>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/580b2de3ccb5637373c08f4b.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 10999번 &quot;구간 합 구하기2&quot; (원문 이미지 6)" loading="lazy" src="/assets/img/legacy/580b2de3ccb5637373c08f4b.png"/></span></figure>
 </p>
 <p>구간합을 구해주는 함수이다.</p>
 <p>여기서의 Key Point는 update_lazy이다.</p>
 <p>이후에 설명을 하겠지만, sum에서 update_lazy를 해주어야 정상적으로 Lazy Propagation 알고리즘이 작동한다.</p>
 <p><span>즉, lazy Propagation에서 나중에 업데이트한다는 의미가 sum을 구할때 lazy를 적용해준다는 의미이다.</span></p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/84a1b7d5af4a67df083a72c2.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 10999번 &quot;구간 합 구하기2&quot; (원문 이미지 7)" loading="lazy" src="/assets/img/legacy/84a1b7d5af4a67df083a72c2.png"/></span></figure>
 </p>
 <p><span>이 또한 조건문으로 원하는 구간과 해당 노드의 구간을 체크한다.</span></p>
 <p><span>만약 겹치지 않는다면 0을 리턴한다.</span></p>
 <p><span>전부 포함된다면 해당노드의 값을 리턴해준다.</span></p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/bd3638887c35a434ed1a56bd.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 10999번 &quot;구간 합 구하기2&quot; (원문 이미지 8)" loading="lazy" src="/assets/img/legacy/bd3638887c35a434ed1a56bd.png"/></span></figure>
 </p>
 <p>그게 아니라면 이전의 init과 동일하게 재귀함수를 진행한다.</p>
 <p> </p>
@@ -101,7 +101,7 @@ legacy_original_category: "IT/알고리즘"
 <p> </p>
 <p> </p>
 <h3><b>*범위 update를 해주는 함수 update_range</b></h3>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/c4030e645f5a05e25707f0f0.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 10999번 &quot;구간 합 구하기2&quot; (원문 이미지 9)" loading="lazy" src="/assets/img/legacy/c4030e645f5a05e25707f0f0.png"/></span></figure>
 </p>
 <p> </p>
 <p><span>일반 update가 아니라 구간의 update를 수행한다.</span></p>
@@ -109,7 +109,7 @@ legacy_original_category: "IT/알고리즘"
 <p><span>쉽게 말해서 해당 노드가 우리가 update하고 싶은 구간을 모두 포함하고 있다면 lazy Propagation을 수행하고, </span></p>
 <p><span>그게아니라 해당 노드가 update하고 싶은 구간의 일부 부분만을 포함하고 있다면 일반적인 update_range 코드가 수행된다.</span></p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/5487cf266b6d414dd840c4a7.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 10999번 &quot;구간 합 구하기2&quot; (원문 이미지 10)" loading="lazy" src="/assets/img/legacy/5487cf266b6d414dd840c4a7.png"/></span></figure>
 </p>
 <p><span>이 또한 if 문으로 원하는 구간과 해당 노드의 구간을 비교한다.</span></p>
 <p><span>위에 적힌대로 수행한다.</span></p>
@@ -120,7 +120,7 @@ legacy_original_category: "IT/알고리즘"
 <p> </p>
 <p> </p>
 <h3><b>* lazy 리스트를 통해 update를 해주는 update_lazy</b></h3>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/155eabd2eb1c662c92be1d60.png"/></span></figure>
+<p><figure><span><img alt="[파이썬] &lt;백준 알고리즘&gt; 10999번 &quot;구간 합 구하기2&quot; (원문 이미지 11)" loading="lazy" src="/assets/img/legacy/155eabd2eb1c662c92be1d60.png"/></span></figure>
 </p>
 <p>update_lazy는 단순히 lazy의 값만 update하는 것이 아닌 해당 노드에 lazy값이 존재한다면 tree 값도 변경해준다.</p>
 <p>그리고 lazy 값을 자식으로 넘겨주면서 propagation이 일어나게 한다.</p>

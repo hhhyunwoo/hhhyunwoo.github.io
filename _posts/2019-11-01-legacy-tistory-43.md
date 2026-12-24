@@ -12,7 +12,7 @@ legacy_original_category: "Daily/LG 글로벌 챌린저 25th"
 
 <div class="legacy-article">
 <p>2019-10-31 </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/f12eae8740bb27cb4ec23387.png"/></span></figure>
+<p><figure><span><img alt="[LG 글로벌챌린저] 끝나지 않은 LG 글로벌챌린저, 그리고 시상식 (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/f12eae8740bb27cb4ec23387.png"/></span></figure>
 </p>
 <p>아침 6시 기차를 타고 마곡나루역 LG 사이언스 파크로 향했다.</p>
 <p>약 10개월 가량을 열심히 달려온 우리였기에 기대를 전혀 하지않았다고 말은 못하겠다. 나름 매일매일 만나서 보고서 작성하고, 열심히 토론하며 진행했기 때문에 사실 수상에 대해 조금의 기대는 있었다 ㅎㅎ</p>

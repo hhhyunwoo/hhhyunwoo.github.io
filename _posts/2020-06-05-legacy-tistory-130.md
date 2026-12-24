@@ -14,13 +14,13 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <h4><b> [월드프렌즈 ICT 봉사단] 05. 몽골 현지 친구들이 시켜주는 울란바토르 투어 1편</b></h4>
 <p> </p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/fa550889b5a23594af53b812.jpg"/></span><figcaption>오늘도 개미는 </figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 05. 몽골 현지 친구들이 시켜주는 울란바토르 투어 1편 (feat. 몽골 가라오케 노래방) (원문 이미지 1)" loading="lazy" src="/assets/img/legacy/fa550889b5a23594af53b812.jpg"/></span><figcaption>오늘도 개미는 </figcaption>
 </figure>
 </p>
 <p>오늘도 열심히 일을 하고 ...</p>
 <p>일을 했다..</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/597f716665fbd0ea0876179b.png"/></span><figcaption>열심히 일을하네</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 05. 몽골 현지 친구들이 시켜주는 울란바토르 투어 1편 (feat. 몽골 가라오케 노래방) (원문 이미지 2)" loading="lazy" src="/assets/img/legacy/597f716665fbd0ea0876179b.png"/></span><figcaption>열심히 일을하네</figcaption>
 </figure>
 </p>
 <p> </p>
@@ -39,14 +39,14 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p>과연 몽골의 가라오케는 어떨까???</p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/c7933eb2ee106dfc8fce2ae1.png"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/f77ca0b75c189838dbeb00b0.jpg"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 05. 몽골 현지 친구들이 시켜주는 울란바토르 투어 1편 (feat. 몽골 가라오케 노래방) (원문 이미지 3)" loading="lazy" src="/assets/img/legacy/c7933eb2ee106dfc8fce2ae1.png"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 05. 몽골 현지 친구들이 시켜주는 울란바토르 투어 1편 (feat. 몽골 가라오케 노래방) (원문 이미지 4)" loading="lazy" src="/assets/img/legacy/f77ca0b75c189838dbeb00b0.jpg"/></span></div>
 <figcaption>처음 간 카라오케</figcaption>
 </figure>
 <figure><span><a href="https://qrlagusdn.tistory.com/130">[이미지는 원문에서 확인]</a></span></figure>
 </p>
 <p>처음 찾은 가라오케로 갔지만 한국노래가 많이 없어서 빠꾸,,,,</p>
 <p> </p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/705ec296fe86371c86927a45.jpg"/></span><figcaption>두번째 찾은 가라오케!!</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 05. 몽골 현지 친구들이 시켜주는 울란바토르 투어 1편 (feat. 몽골 가라오케 노래방) (원문 이미지 5)" loading="lazy" src="/assets/img/legacy/705ec296fe86371c86927a45.jpg"/></span><figcaption>두번째 찾은 가라오케!!</figcaption>
 </figure>
 </p>
 <p> </p>
@@ -65,7 +65,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 </p>
 <p> </p>
 <p><figure>
-<div><span><img alt="" loading="lazy" src="/assets/img/legacy/5f36dceab459532ac0226abb.jpg"/></span><span><img alt="" loading="lazy" src="/assets/img/legacy/ab4eeb2b6f70aef31a8a16b3.png"/></span></div>
+<div><span><img alt="[월드프렌즈 ICT 봉사단] 05. 몽골 현지 친구들이 시켜주는 울란바토르 투어 1편 (feat. 몽골 가라오케 노래방) (원문 이미지 6)" loading="lazy" src="/assets/img/legacy/5f36dceab459532ac0226abb.jpg"/></span><span><img alt="[월드프렌즈 ICT 봉사단] 05. 몽골 현지 친구들이 시켜주는 울란바토르 투어 1편 (feat. 몽골 가라오케 노래방) (원문 이미지 7)" loading="lazy" src="/assets/img/legacy/ab4eeb2b6f70aef31a8a16b3.png"/></span></div>
 <figcaption>와웅!</figcaption>
 </figure>
 </p>
@@ -81,7 +81,7 @@ legacy_original_category: "Daily/월드프렌즈 ICT 봉사단"
 <p> </p>
 <p> </p>
 <p>그리고 밥 먹으러 갔다!</p>
-<p><figure><span><img alt="" loading="lazy" src="/assets/img/legacy/ce0402f6cff7c48c43cf4601.png"/></span><figcaption>대망의 한식!!!</figcaption>
+<p><figure><span><img alt="[월드프렌즈 ICT 봉사단] 05. 몽골 현지 친구들이 시켜주는 울란바토르 투어 1편 (feat. 몽골 가라오케 노래방) (원문 이미지 8)" loading="lazy" src="/assets/img/legacy/ce0402f6cff7c48c43cf4601.png"/></span><figcaption>대망의 한식!!!</figcaption>
 </figure>
 </p>
 <p>일주일 만에 먹는 한식...</p>
