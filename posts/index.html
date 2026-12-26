@@ -1,0 +1,3726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Posts - Hans H. Kim</title>
+    <meta name="description" content="Hans H. Kim — Machine Learning Engineer based in Canada. Writing about MLOps, Kubernetes, software engineering, and the experience of pursuing a developer career overseas from Korea.">
+    
+    <link rel="canonical" href="https://hhhyunwoo.github.io/all-posts/">
+    <link rel="alternate" type="application/rss+xml" title="Hans H. Kim RSS" href="https://hhhyunwoo.github.io/rss.xml">
+
+    <!-- SEO Meta Tags -->
+    <meta property="og:title" content="Blog Posts - Hans H. Kim">
+    <meta property="og:description" content="Hans H. Kim — Machine Learning Engineer based in Canada. Writing about MLOps, Kubernetes, software engineering, and the experience of pursuing a developer career overseas from Korea.">
+    <meta property="og:url" content="https://hhhyunwoo.github.io/all-posts/">
+    <meta property="og:type" content="website">
+    
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/assets/img/favicons/favicon.ico">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Analytics -->
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XPPMRD9K2F"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XPPMRD9K2F');
+    </script>
+    
+    
+    <link rel="stylesheet" href="/assets/css/site-shell.css">
+</head>
+<body>
+    
+<header class="site-header">
+  <a class="wordmark" href="/">Hans H. Kim</a>
+  <nav aria-label="Main navigation">
+    <a href="/">Home</a>
+    <a href="/all-posts/" aria-current="page">Posts</a>
+    <a href="/book/">Book</a>
+  </nav>
+</header>
+
+    
+    <!-- Content -->
+    <style>
+#article-index { margin: 1rem 0 3rem; }
+#index-controls { display: flex; flex-wrap: wrap; gap: .7rem; align-items: center; margin: 0 0 1rem; }
+#index-controls input, #index-controls select { min-width: 0; padding: .65rem .8rem; border: 1px solid #cfd6dc; border-radius: 7px; background: white; color: inherit; font: inherit; }
+#index-query { flex: 2 1 190px; }
+#index-category { flex: 1 1 150px; }
+#index-count { font-size: .9rem; opacity: .75; margin: 0 0 1rem; }
+#index-list { list-style: none; padding: 0; margin: 0; }
+#index-list .index-year { font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 .3rem; }
+#index-list .index-post { list-style: none; display: flex; align-items: baseline; gap: 1rem; padding: .65rem 0; margin: 0; border-bottom: 1px solid #eff0f2; }
+#index-list .index-title { font-size: 1rem; font-weight: 500; line-height: 1.4; overflow-wrap: anywhere; }
+#index-list .index-meta { font-size: .78rem; opacity: .8; margin-top: .2rem; }
+#index-list time { margin-left: auto; white-space: nowrap; font-size: .8rem; opacity: .8; }
+#index-controls[hidden], #index-list [hidden], #index-empty[hidden] { display: none !important; }
+@media(max-width: 480px) { #index-list .index-post { gap: .5rem; } #index-list time { font-size: .72rem; } }
+</style>
+<main class="page listing"><h1>Posts</h1><p class="lead">Notes on engineering, career, and life.</p>
+<div id="article-index">
+  <div id="index-controls" hidden>
+    <input id="index-query" type="search" aria-label="Search posts by title" placeholder="Search posts..." autocomplete="off">
+    <select id="index-category" aria-label="Filter by category"><option value="">All categories</option></select>
+  </div>
+  <p id="index-count" aria-live="polite">298 posts</p>
+  <ul id="index-list">
+    
+    
+      
+      
+        <li class="index-year" data-year="2026">2026</li>
+        
+      
+      <li class="index-post" data-year="2026" data-categories="mentoring/learning">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-224288870953/">What is Servant Leadership</a>
+          
+            <div class="index-meta">mentoring/learning</div>
+          
+        </div>
+        <time datetime="2026-05-18T00:00:00+09:00">May 18</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2026" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-224287871355/">재미없다 라는 생각</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2026-05-17T00:00:00+09:00">May 17</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2026" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-224246535016/">26.04.08 Picture My Future Self</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2026-04-09T00:00:00+09:00">Apr 09</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2026" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-224227799942/">Let me be in the Arena</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2026-03-24T00:00:00+09:00">Mar 24</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2026" data-categories="mentoring/learning">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-224199240512/">멘토링과 1:1</a>
+          
+            <div class="index-meta">mentoring/learning</div>
+          
+        </div>
+        <time datetime="2026-02-28T00:00:00+09:00">Feb 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2026" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-224199226794/">My New Journey</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2026-02-28T00:00:00+09:00">Feb 28</time>
+      </li>
+    
+      
+      
+        <li class="index-year" data-year="2025">2025</li>
+        
+      
+      <li class="index-post" data-year="2025" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/%ED%95%B4%EC%99%B8%EC%B7%A8%EC%97%85%ED%9A%8C%EA%B3%A0/">한국에서 캐나다 개발자 잡 오퍼를 받기까지 | 2025 해외 취업 회고</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2025-11-03T00:00:00+09:00">Nov 03</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2025" data-categories="mentoring/learning">
+        <div>
+          <a class="index-title" href="/posts/mentoring_1/">[CMOE 북코칭] &#39;왜 리더인가&#39; / 박중근 멘토님</a>
+          
+            <div class="index-meta">mentoring/learning</div>
+          
+        </div>
+        <time datetime="2025-05-26T00:00:00+09:00">May 26</time>
+      </li>
+    
+      
+      
+        <li class="index-year" data-year="2024">2024</li>
+        
+      
+      <li class="index-post" data-year="2024" data-categories="mentoring/learning">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-223702062836/">2024 In Retrospect (ft. 모든것은 태도에서 결정된다)</a>
+          
+            <div class="index-meta">mentoring/learning</div>
+          
+        </div>
+        <time datetime="2024-12-22T00:00:00+09:00">Dec 22</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2024" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-223670446731/">[Operating System Concepts] Ch05. Process Scheduling (wip)</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2024-11-23T00:00:00+09:00">Nov 23</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2024" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-223654967258/">24.11.10 Collect my own puzzles</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2024-11-10T00:00:00+09:00">Nov 10</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2024" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-223647038198/">타인을 감동시키자</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2024-11-05T00:00:00+09:00">Nov 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2024" data-categories="mentoring/learning">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-223634415326/">[어쩌다 어른, 그리고 시작] 박중근 멘토님 특강 후기</a>
+          
+            <div class="index-meta">mentoring/learning</div>
+          
+        </div>
+        <time datetime="2024-10-26T00:00:00+09:00">Oct 26</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2024" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-223600110161/">If you are going through hell, keep going</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2024-09-29T00:00:00+09:00">Sep 29</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2024" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-223587470056/">읽는다, 쓴다, 뛴다, 걷는다</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2024-09-18T00:00:00+09:00">Sep 18</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2024" data-categories="mentoring/learning">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-223511981433/">Start with WHY (큰 리더가 되기 위해)</a>
+          
+            <div class="index-meta">mentoring/learning</div>
+          
+        </div>
+        <time datetime="2024-07-14T00:00:00+09:00">Jul 14</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2024" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-223449736004/">서초에 산다(하고 싶다)</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2024-05-17T00:00:00+09:00">May 17</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2024" data-categories="mentoring/learning">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-223447711185/">How to be a GREAT leader</a>
+          
+            <div class="index-meta">mentoring/learning</div>
+          
+        </div>
+        <time datetime="2024-05-15T00:00:00+09:00">May 15</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2024" data-categories="mentoring/learning">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-223430001987/">업의 본질은 무엇인가?</a>
+          
+            <div class="index-meta">mentoring/learning</div>
+          
+        </div>
+        <time datetime="2024-04-28T00:00:00+09:00">Apr 28</time>
+      </li>
+    
+      
+      
+        <li class="index-year" data-year="2023">2023</li>
+        
+      
+      <li class="index-post" data-year="2023" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/blog-3q-review/">2023년 3분기 회고</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2023-10-21T00:00:00+09:00">Oct 21</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/blog-newjourney/">🏢 첫번째 퇴사, 첫번째 이직</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2023-10-03T00:00:00+09:00">Oct 03</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/sre-ch18/">[SRE] Ch18. Software Engineering in SRE</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-08-30T00:00:00+09:00">Aug 30</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/sre-ch17/">[SRE] Ch17. Testing for Reliability</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-08-30T00:00:00+09:00">Aug 30</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/sre-ch12/">[SRE] Ch12. Effective TroubleShooting</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-08-16T00:00:00+09:00">Aug 16</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/sre-ch11/">[SRE] Ch11. Being On-Call</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-08-15T00:00:00+09:00">Aug 15</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/sre-ch10/">[SRE] Ch10. Practical Alerting from Time-Series Data</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-08-02T00:00:00+09:00">Aug 02</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/sre-ch9/">[SRE] Ch09. Simplicity</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-08-01T00:00:00+09:00">Aug 01</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/sre-ch8/">[SRE] Ch08. Release Engineering</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-07-31T00:00:00+09:00">Jul 31</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/linux-mmap/">[Linux] mmap() 에 대해서</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2023-07-28T00:00:00+09:00">Jul 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/sre-ch7/">[SRE] Ch07. The Evolution of Automation at Google</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-07-26T00:00:00+09:00">Jul 26</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/sre-ch6/">[SRE] Ch06. Monitoring Distrubuted Systems</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-07-25T00:00:00+09:00">Jul 25</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/sre-ch5/">[SRE] Ch05. Eliminating Toil</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-07-19T00:00:00+09:00">Jul 19</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/sre-ch4/">[SRE] Ch04. Service Level Objectives</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-07-18T00:00:00+09:00">Jul 18</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/sre-ch3/">[SRE] Ch03. Embracing Risk</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-07-14T00:00:00+09:00">Jul 14</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/sre-ch1/">[SRE] Ch02. The Production Environment at Google, from the Viewpoint of an SRE</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-07-08T00:00:00+09:00">Jul 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="reviews/music">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-177/">[공유] 100년전 미국 재즈클럽으로 당신을 초대합니다…뮤지컬 &#39;시카고&#39;</a>
+          
+            <div class="index-meta">reviews/music</div>
+          
+        </div>
+        <time datetime="2023-07-07T00:00:00+09:00">Jul 07</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/data-intensive-ch1/">[데이터 중심 애플리케이션 설계] Ch1. Reliable, Scalable, and Maintainable Applications</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-06-27T00:00:00+09:00">Jun 27</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/etcd-learning-key-value-stores/">[etcd] [Docs Learning] etcd versus other key-value stores</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2023-06-26T00:00:00+09:00">Jun 26</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s-termination-of-pod/">[K8S] Termination of Pods</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2023-06-22T00:00:00+09:00">Jun 22</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/database">
+        <div>
+          <a class="index-title" href="/posts/data-mysql-index-b-tree/">[Data Structure] MySQL Index 자료구조 B-tree</a>
+          
+            <div class="index-meta">tech/database</div>
+          
+        </div>
+        <time datetime="2023-06-21T00:00:00+09:00">Jun 21</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s-kubelet-change-ip/">[K8S] Worker Node의 Kubelet IP 변경하기</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2023-06-20T00:00:00+09:00">Jun 20</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/gpu-nvml-trouble-shooting/">[GPU] NVML Function Not Found Error (ft. pynvml)</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2023-06-14T00:00:00+09:00">Jun 14</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/etcd-learning-kv-api-guarantees/">[etcd] [Docs Learning] KV API Guarantees</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2023-06-12T00:00:00+09:00">Jun 12</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/leetcode-69/">[Leetcode] 69. Sqrt(x) with Binary Search</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2023-06-08T00:00:00+09:00">Jun 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/etcd-learning-authentication-design/">[etcd] [Docs Learning] etcd v3 authentication design</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2023-06-05T00:00:00+09:00">Jun 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="mentoring/translations">
+        <div>
+          <a class="index-title" href="/posts/eng_k8s-flannel-networking/">[번역] Kubernetes: Flannel Networking</a>
+          
+            <div class="index-meta">mentoring/translations</div>
+          
+        </div>
+        <time datetime="2023-05-31T00:00:00+09:00">May 31</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="mentoring/translations">
+        <div>
+          <a class="index-title" href="/posts/eng_life-of-a-packet-in-k8s/">[번역] Life of a Packet in Kubernetes— Part 3</a>
+          
+            <div class="index-meta">mentoring/translations</div>
+          
+        </div>
+        <time datetime="2023-05-30T00:00:00+09:00">May 30</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/network-study-ch12/">[CISCO 네트워킹] 12. IPv6 로 떠나는 여행</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-05-29T00:00:00+09:00">May 29</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/etcd-learning-learner-design/">[etcd] [Docs Learning] Learner Design</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2023-05-23T00:00:00+09:00">May 23</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/network-study-ch08/">[CISCO 네트워킹] 8. 라우팅 프로토콜과의 한판</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-05-21T00:00:00+09:00">May 21</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/etcd-learning-client-design/">[etcd] [Docs Learning] Client Design</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2023-05-21T00:00:00+09:00">May 21</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/etcd-learning-data-model/">[etcd] [Docs Learning] Data Model</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2023-05-20T00:00:00+09:00">May 20</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/infiniband-nccl-issue/">[Infiniband] NCCL WARN Call to ibv_reg_mr failed 이슈 해결</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2023-05-18T00:00:00+09:00">May 18</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s-kernel-epoll-etcd-leader/">[K8S] 5.4.0-132 커널의 epoll 버그로 인한 etcd leader election 이슈</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2023-05-17T00:00:00+09:00">May 17</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s-gpu-mig/">[K8S] Kuberntes에서 A100 GPU Node 의 MIG 설정하기</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2023-05-15T00:00:00+09:00">May 15</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s-coredns-debug/">[K8S] 같은 노드의 CoreDNS 로의 응답이 없는 이슈 (dns resolution failed)</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2023-05-11T00:00:00+09:00">May 11</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s-kubespray-master1/">[K8S] Kubespray로 만든 Kubernetes 클러스터의 Master 1번 Node 장애 복구</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2023-05-07T00:00:00+09:00">May 07</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/gpu-uncorrectable-ecc/">[GPU] uncorrectable ECC 에러로 인한 GPU 카드 인식 불가 현상</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2023-05-06T00:00:00+09:00">May 06</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s-prometheus-disk-pressure/">[K8S] Prometheus 의 Disk Pressure 현상</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2023-05-03T00:00:00+09:00">May 03</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s-iptable/">[K8S] iptables 설정이 80, 443 통신을 막는 이슈</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2023-04-13T00:00:00+09:00">Apr 13</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s-v100-memory-hang/">[K8S] V100 GPU 장비 메모리 Hang 발생 Trouble shooting</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2023-04-03T00:00:00+09:00">Apr 03</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s-kubeadm-delete/">[K8S] host 에서 Kubeadm 으로 Kubernetes 환경 제거하기</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2023-03-12T00:00:00+09:00">Mar 12</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s-dns-failure/">[K8S] Node 에서 Domain Resolving(nslookup) 실패 이슈</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2023-02-10T00:00:00+09:00">Feb 10</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s-connection-failed/">[K8S] MongoDB Connection Failed 이슈</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2023-02-09T00:00:00+09:00">Feb 09</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/nfs-rpcbind-masked/">[NFS] NFS Mount 시 &#39;Unit rpcbind.socket is masked&#39; 에러 발생</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2023-02-04T00:00:00+09:00">Feb 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/network-study-ch07-2/">[CISCO 네트워킹] 7. 라우터만 알면 네트워크 도사? (2)</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-01-23T00:00:00+09:00">Jan 23</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/cleancode_ch17/">[Clean code] Ch17. Smells and Heuristics</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-01-16T00:00:00+09:00">Jan 16</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/cleancode_ch13/">[Clean code] Ch13. Concurrency</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-01-15T00:00:00+09:00">Jan 15</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/network-study-ch07-1/">[CISCO 네트워킹] 7. 라우터만 알면 네트워크 도사? (1)</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-01-06T00:00:00+09:00">Jan 06</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/cleancode_ch12/">[Clean code] Ch12. Emergence</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-01-04T00:00:00+09:00">Jan 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/cleancode_ch11/">[Clean code] Ch11. System</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-01-04T00:00:00+09:00">Jan 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/cleancode_ch10/">[Clean code] Ch10. Classes</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-01-04T00:00:00+09:00">Jan 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2023" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/cleancode_ch09/">[Clean code] Ch09. Unit Tests</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2023-01-04T00:00:00+09:00">Jan 04</time>
+      </li>
+    
+      
+      
+        <li class="index-year" data-year="2022">2022</li>
+        
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/network-study-ch06/">[CISCO 네트워킹] 6. 스위치를 켜라</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-12-23T00:00:00+09:00">Dec 23</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/network-study-ch05/">[CISCO 네트워킹] 5. IP 주소로의 여행</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-12-17T00:00:00+09:00">Dec 17</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/network-study-ch04/">[CISCO 네트워킹] 4. 네트워크 장비에 관한 이야기</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-12-07T00:00:00+09:00">Dec 07</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/network-study-ch01/">[CISCO 네트워킹] 2. 네트워크와 케이블, 그리고 친구들 </a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-12-03T00:00:00+09:00">Dec 03</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s-nginx-413-error/">[K8S] Ingress Nginx 413 http error (payload too large) 이슈 해결</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2022-11-02T00:00:00+09:00">Nov 02</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/dns/">[Network] DNS는 어떻게 작동할까?</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2022-10-30T00:00:00+09:00">Oct 30</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/cleancode_ch07/">[Clean code] Ch07,08. Error Handling</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-10-30T00:00:00+09:00">Oct 30</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/cleancode_ch05/">[Clean code] Ch05,06. Fomatting &amp; Objects and Data Structures</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-10-24T00:00:00+09:00">Oct 24</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/cleancode_ch04/">[Clean code] Ch04. Annotation</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-10-23T00:00:00+09:00">Oct 23</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/cleancode_ch03/">[Clean code] Ch03. Functions</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-10-16T00:00:00+09:00">Oct 16</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/cleancode_ch02/">[Clean code] Ch02. Meaningful Names</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-10-15T00:00:00+09:00">Oct 15</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/golang-basic/">[Golang] map, slice, list 정리 </a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2022-07-23T00:00:00+09:00">Jul 23</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="mentoring/translations">
+        <div>
+          <a class="index-title" href="/posts/eng04_pid-namespace/">[번역] Pid 네임스페이스에 대한 궁금증 </a>
+          
+            <div class="index-meta">mentoring/translations</div>
+          
+        </div>
+        <time datetime="2022-07-16T00:00:00+09:00">Jul 16</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/linux_ch10/">[Linux System Programming] Ch10 시그널 </a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-07-10T00:00:00+09:00">Jul 10</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="mentoring/translations">
+        <div>
+          <a class="index-title" href="/posts/eng03-code/">[번역] The Code Review Pyramid</a>
+          
+            <div class="index-meta">mentoring/translations</div>
+          
+        </div>
+        <time datetime="2022-07-09T00:00:00+09:00">Jul 09</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/cr-01/">[Code Review] 코드리뷰 참고자료 정리</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2022-07-08T00:00:00+09:00">Jul 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/tb_golang/">[Golang] go module &#39;connection refuesd&#39; 오류 해결</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2022-06-03T00:00:00+09:00">Jun 03</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/tb_linux/">[Linux] User에 Sudo 권한 부여하기 (feat. Jupyter notebook)</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2022-05-12T00:00:00+09:00">May 12</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="mentoring/learning">
+        <div>
+          <a class="index-title" href="/posts/system_arch_14/">[System Design Interview] 14. 유튜브 설계 </a>
+          
+            <div class="index-meta">mentoring/learning</div>
+          
+        </div>
+        <time datetime="2022-05-02T00:00:00+09:00">May 02</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s_taint/">[K8S] Pod 스케줄링 에러 scheduler 0/5 nodes are available</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2022-04-28T00:00:00+09:00">Apr 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s-kubeconfig/">[K8S] Kubectx 사용 시 선택한 kubeconfig 를 제대로 못 불러오는 문제 해결</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2022-04-21T00:00:00+09:00">Apr 21</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/linux_ch08/">[Linux System Programming] Ch08 파일과 디렉터리 관리 </a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-04-19T00:00:00+09:00">Apr 19</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/linux_ch07/">[Linux System Programming] Ch07 스레딩 </a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-04-09T00:00:00+09:00">Apr 09</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/miracle07/">[미라클모닝][MKYU] 514 프로젝트 7일차 </a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2022-04-07T00:00:00+09:00">Apr 07</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/miracle05/">[미라클모닝][MKYU] 514 프로젝트 5일차 </a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2022-04-05T00:00:00+09:00">Apr 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/miracle04/">[미라클모닝][MKYU] 514 프로젝트 4일차 </a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2022-04-04T00:00:00+09:00">Apr 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/miracle02/">[미라클모닝][MKYU] 514 프로젝트 2일차 </a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2022-04-02T00:00:00+09:00">Apr 02</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/miracle01/">[미라클모닝][MKYU] 514 프로젝트 1일차 </a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2022-04-01T00:00:00+09:00">Apr 01</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/miracle00/">[미라클모닝][MKYU] 514 서약서 </a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2022-03-31T00:00:00+09:00">Mar 31</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/linux_ch06/">[Linux System Programming] Ch06 고급 프로세스 관리 </a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-03-30T00:00:00+09:00">Mar 30</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/linux_ch05/">[Linux System Programming] Ch05 프로세스 관리 </a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-03-24T00:00:00+09:00">Mar 24</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/linux_ch04/">[Linux System Programming] Ch04 고급 버퍼 입출력 </a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-03-21T00:00:00+09:00">Mar 21</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/linux_ch03/">[Linux System Programming] Ch03 버퍼 입출력 </a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-03-13T00:00:00+09:00">Mar 13</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/linux_ch02/">[Linux System Programming] Ch02 파일 입출력</a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-03-09T00:00:00+09:00">Mar 09</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/blockchain/">[BlockChain] Blockchain Transaction flow</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2022-03-05T00:00:00+09:00">Mar 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/tb-shell/">[Shell] Shell script에서의 특수문자 사용</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2022-02-21T00:00:00+09:00">Feb 21</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/database">
+        <div>
+          <a class="index-title" href="/posts/tb02-sqlalchemy/">[SQLalchemy] NULL 조회 </a>
+          
+            <div class="index-meta">tech/database</div>
+          
+        </div>
+        <time datetime="2022-02-17T00:00:00+09:00">Feb 17</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/k8s_service/">[Kubernetes] Kubernetes 서비스 정리(ClusterIP, Nodeport, Loadbalancer)  </a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2022-02-14T00:00:00+09:00">Feb 14</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/docker/">[Docker] Centos Image 에서 sudo command not found 에러</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2022-02-07T00:00:00+09:00">Feb 07</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/sudoer/">[Linux] Sudoer 및 sudo 사용하기. sudo passwd 실행 안될 때</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2022-02-03T00:00:00+09:00">Feb 03</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/database">
+        <div>
+          <a class="index-title" href="/posts/mysql/">[MySQL] == NULL 값 조회 안되는 이슈 </a>
+          
+            <div class="index-meta">tech/database</div>
+          
+        </div>
+        <time datetime="2022-01-21T00:00:00+09:00">Jan 21</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/crontabl/">[Crontab] [Tip] Crontab 이슈 해결 </a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2022-01-20T00:00:00+09:00">Jan 20</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/database">
+        <div>
+          <a class="index-title" href="/posts/mongo/">[MongoDB] MongoDB 버전차이 연결 실패 에러 </a>
+          
+            <div class="index-meta">tech/database</div>
+          
+        </div>
+        <time datetime="2022-01-14T00:00:00+09:00">Jan 14</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="tech/books">
+        <div>
+          <a class="index-title" href="/posts/book01/">[독서][부의 추월차선] 부의 추월차선은 어떻게 갈 수 있을까 </a>
+          
+            <div class="index-meta">tech/books</div>
+          
+        </div>
+        <time datetime="2022-01-08T00:00:00+09:00">Jan 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2022" data-categories="mentoring/translations">
+        <div>
+          <a class="index-title" href="/posts/eng02-google/">[번역] Google Pro Tip: 대략적인 계산방식을 통한 최적의 디자인을 하기</a>
+          
+            <div class="index-meta">mentoring/translations</div>
+          
+        </div>
+        <time datetime="2022-01-05T00:00:00+09:00">Jan 05</time>
+      </li>
+    
+      
+      
+        <li class="index-year" data-year="2021">2021</li>
+        
+      
+      <li class="index-post" data-year="2021" data-categories="mentoring/translations">
+        <div>
+          <a class="index-title" href="/posts/eng01-stackoverflow/">[번역] Stack Overflow는 어떻게 운영되고 있을까?</a>
+          
+            <div class="index-meta">mentoring/translations</div>
+          
+        </div>
+        <time datetime="2021-12-28T00:00:00+09:00">Dec 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2021" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/audio-ffprobe/">[Audio] ffprobe 설명 및 사용법</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2021-12-26T00:00:00+09:00">Dec 26</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2021" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/tb10-k8s-grafana-kibana/">[K8S] Grafana vs Kibana</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2021-12-19T00:00:00+09:00">Dec 19</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2021" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/tb09-k8s/">[K8S] 쿠버네티스 재시작은 어떻게? Rollout restart vs apply</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2021-12-15T00:00:00+09:00">Dec 15</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2021" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/tb08-k8s/">[K8S] kubernetes imagepullpolicy 는 무엇이고 언제 적용될까?</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2021-12-11T00:00:00+09:00">Dec 11</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2021" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/ml/">[MLops] [MLops Deployment &amp; Monitoring] Model Monitoring</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2021-12-03T00:00:00+09:00">Dec 03</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2021" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/tb01-args/">[Python] Python에서 * 와 ** 의 차이</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2021-11-24T00:00:00+09:00">Nov 24</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2021" data-categories="tech/kubernetes">
+        <div>
+          <a class="index-title" href="/posts/tb05-k8s_log_aggregator/">[K8S] 쿠버네티스(K8S)에서의 Log Aggregator, Logstash vs Fluentd</a>
+          
+            <div class="index-meta">tech/kubernetes</div>
+          
+        </div>
+        <time datetime="2021-11-23T00:00:00+09:00">Nov 23</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2021" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/bucketList/">[Blog] Bucket List</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2021-11-22T00:00:00+09:00">Nov 22</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2021" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/tb04-ffmpeg/">[Audio] ffmpeg 사용해서 16k wav 파일로 변환하기</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2021-11-17T00:00:00+09:00">Nov 17</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2021" data-categories="tech/database">
+        <div>
+          <a class="index-title" href="/posts/tb06-mysql-server-error/">[Trouble Shooting] [DB] ERROR 2006 (HY000) MySQL server has gone away 에러 해결</a>
+          
+            <div class="index-meta">tech/database</div>
+          
+        </div>
+        <time datetime="2021-11-15T00:00:00+09:00">Nov 15</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2021" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/tb07-jekyll-bundler-error/">[Trouble Shooting] Jekyll chirpy 템플릿으로 Github 블로그 시작하기. (Bundler Install Error)</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2021-11-13T00:00:00+09:00">Nov 13</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2021" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/First-post/">First Post</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2021-11-12T00:00:00+09:00">Nov 12</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2021" data-categories="reviews/books">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-176/">&lt;데미안&gt; 우리는 자신만의 목표를 향해 날아가려고 치열하게 노력하고 있는가</a>
+          
+            <div class="index-meta">reviews/books</div>
+          
+        </div>
+        <time datetime="2021-06-13T00:00:00+09:00">Jun 13</time>
+      </li>
+    
+      
+      
+        <li class="index-year" data-year="2020">2020</li>
+        
+      
+      <li class="index-post" data-year="2020" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-173/">글 쓸 것들</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2020-12-06T00:00:00+09:00">Dec 06</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-172/">돈이 얼마나 있어야 돈 걱정 없이 살 수 있을까?</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2020-12-06T00:00:00+09:00">Dec 06</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-170/">[월드프렌즈 ICT 봉사단] 12. 테를지 국립공원 2일차 + 징기스칸 동상</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2020-12-06T00:00:00+09:00">Dec 06</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-169/">[파이썬] &lt;백준 알고리즘&gt; 4864번 &quot;숫자카드&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-07-05T00:00:00+09:00">Jul 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-167/">[파이썬] &lt;백준 알고리즘&gt; 2458번 &quot;키 순서&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-07-04T00:00:00+09:00">Jul 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-166/">[파이썬] &lt;백준 알고리즘&gt; 4864번 &quot;숫자카드&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-07-02T00:00:00+09:00">Jul 02</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-165/">[파이썬] &lt;백준 알고리즘&gt; 1238번 &quot;파티&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-07-01T00:00:00+09:00">Jul 01</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-164/">[파이썬] &lt;백준 알고리즘&gt; 11404번 &quot;플로이드&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-30T00:00:00+09:00">Jun 30</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-161/">[파이썬] &lt;백준 알고리즘&gt; 2660번 &quot;회장뽑기&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-30T00:00:00+09:00">Jun 30</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-160/">[월드프렌즈 ICT 봉사단] 11. 게르에서 첫 날_테를지 국립공원에서 드디어 말을 타다!! (feat. 몽골친구 말타기)</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2020-06-29T00:00:00+09:00">Jun 29</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-163/">[파이썬] &lt;백준 알고리즘&gt; 1389번 &quot;케빈 베이컨의 6단계 법칙&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-28T00:00:00+09:00">Jun 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-162/">[파이썬] &lt;백준 알고리즘&gt; 2606번 &quot;바이러스&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-28T00:00:00+09:00">Jun 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-158/">[월드프렌즈 ICT 봉사단] 10. 신나는 두 번째 주말 (feat. 몽골 별장 체험, 몽골 친구가 해주는 전통요리 허르헉!)</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2020-06-28T00:00:00+09:00">Jun 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-159/">[파이썬] &lt;백준 알고리즘&gt; 1781번 &quot;컵라면&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-27T00:00:00+09:00">Jun 27</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-157/">[파이썬] &lt;백준 알고리즘&gt; 1202번 &quot;보석 도둑&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-27T00:00:00+09:00">Jun 27</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-156/">[파이썬] &lt;백준 알고리즘&gt; 12865번 &quot;평범한 배낭&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-20T00:00:00+09:00">Jun 20</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-155/">[파이썬] &lt;백준 알고리즘&gt; 5014번 &quot;스타트링크&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-19T00:00:00+09:00">Jun 19</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-154/">[파이썬] &lt;백준 알고리즘&gt; 2661번 &quot;좋은 수열&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-18T00:00:00+09:00">Jun 18</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="reviews/books">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-153/">&lt;사피엔스&gt; 20. 호모 사피엔스의 종말 - &quot;우리는 무엇을 원하고 싶은가?&quot;</a>
+          
+            <div class="index-meta">reviews/books</div>
+          
+        </div>
+        <time datetime="2020-06-17T00:00:00+09:00">Jun 17</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-152/">[파이썬] &lt;백준 알고리즘&gt;[크루스칼 알고리즘] 1922번 &quot;네트워크 연결&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-14T00:00:00+09:00">Jun 14</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-146/">[월드프렌즈 ICT 봉사단] 09. 새로운 문화팀 &#39;心봉사팀&#39; 도착 그리고 몽골에서의 일상 + 몽골 헬스장.</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2020-06-12T00:00:00+09:00">Jun 12</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-151/">[파이썬] &lt;백준 알고리즘&gt; 4195번 &quot;친구 네트워크&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-11T00:00:00+09:00">Jun 11</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-145/">[월드프렌즈 ICT 봉사단] 08. 몽골 울란바토르에서의 첫 주말 (feat. 등산) 동네 뒷산 클라쓰....??</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2020-06-11T00:00:00+09:00">Jun 11</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-150/">[파이썬] &lt;백준 알고리즘&gt; 15683번 &quot;감시&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-10T00:00:00+09:00">Jun 10</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="reviews/books">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-149/">&lt;사피엔스&gt; 19. 그리고 그들은 행복하게 살았다 - 진정한 행복은 무엇일까?</a>
+          
+            <div class="index-meta">reviews/books</div>
+          
+        </div>
+        <time datetime="2020-06-10T00:00:00+09:00">Jun 10</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-144/">[월드프렌즈 ICT 봉사단] 07. 몽골 울란바토르에서 월드프렌즈 ICT 봉사단원의 일상</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2020-06-10T00:00:00+09:00">Jun 10</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-148/">[파이썬] &lt;백준 알고리즘&gt; [Union-Collapsing Find] 10775번 &quot;공항&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-09T00:00:00+09:00">Jun 09</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-147/">[파이썬] &lt;백준 알고리즘&gt; 1717번 &quot;집합의 표현&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-09T00:00:00+09:00">Jun 09</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-137/">[파이썬] &lt;파이썬 문법&gt; Counter 모듈 사용하기</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-09T00:00:00+09:00">Jun 09</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-143/">[파이썬] &lt;백준 알고리즘&gt; &lt;삼성기출문제&gt; 13458번 &quot;시험 감독&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-08T00:00:00+09:00">Jun 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-142/">[파이썬] &lt;백준 알고리즘&gt; &lt;삼성기출문제&gt; 13460번 &quot;구슬 탈출2&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-08T00:00:00+09:00">Jun 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="reviews/books">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-141/">&lt;사피엔스&gt; 18. 끝없는 혁명</a>
+          
+            <div class="index-meta">reviews/books</div>
+          
+        </div>
+        <time datetime="2020-06-08T00:00:00+09:00">Jun 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-140/">[파이썬] &lt;백준 알고리즘&gt; 10999번 &quot;구간 합 구하기2&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-08T00:00:00+09:00">Jun 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-136/">[파이썬] &lt;백준 알고리즘&gt; 10816번 &quot;숫자 카드 2&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-08T00:00:00+09:00">Jun 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="reviews/devices">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-135/">[IT 기기 리뷰] &lt;기계식 키보드&gt; 가성비 갑 필립스 G614 LED 게이밍 기계식 키보드</a>
+          
+            <div class="index-meta">reviews/devices</div>
+          
+        </div>
+        <time datetime="2020-06-07T00:00:00+09:00">Jun 07</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-131/">[월드프렌즈 ICT 봉사단] 06. 몽골 현지 친구들이 시켜주는 울란바토르 투어 2편 (feat. 양고기 허르헉)</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2020-06-06T00:00:00+09:00">Jun 06</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-139/">[파이썬] &lt;백준 알고리즘&gt; 9251번 &quot;LCS&quot; (최장 공통 부분 수열 찾기)</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-05T00:00:00+09:00">Jun 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-138/">[파이썬] &lt;백준 알고리즘&gt; 6593번 &quot;상범 빌딩&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-05T00:00:00+09:00">Jun 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-130/">[월드프렌즈 ICT 봉사단] 05. 몽골 현지 친구들이 시켜주는 울란바토르 투어 1편 (feat. 몽골 가라오케 노래방)</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2020-06-05T00:00:00+09:00">Jun 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-134/">[파이썬] &lt;백준 알고리즘&gt; 1920번 &quot;수 찾기&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-04T00:00:00+09:00">Jun 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-133/">[파이썬] &lt;백준 알고리즘&gt; 1339번 &quot;단어 수학&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-04T00:00:00+09:00">Jun 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-132/">[파이썬] &lt;파이썬 문법&gt; 딕셔너리 정렬하기</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-04T00:00:00+09:00">Jun 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-129/">[월드프렌즈 ICT 봉사단] 04. 월드프렌즈 ICT 봉사단, 몽골 울란바토르에서 개발을 시작하다!</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2020-06-04T00:00:00+09:00">Jun 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="reviews/books">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-128/">&lt;사피엔스&gt; 17. 산업의 바퀴 - 소비지상주의에 휘둘리는 우리</a>
+          
+            <div class="index-meta">reviews/books</div>
+          
+        </div>
+        <time datetime="2020-06-04T00:00:00+09:00">Jun 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-127/">[파이썬] &lt;백준 알고리즘&gt; 1300번 &quot;K번째 수&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-04T00:00:00+09:00">Jun 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-126/">[파이썬] &lt;백준 알고리즘&gt; 1038번 &quot;감소하는 수&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-04T00:00:00+09:00">Jun 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-123/">[월드프렌즈 ICT 봉사단] 03. 몽골, 울란바토르에서 하루 3끼 고기먹고 살찌기</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2020-06-03T00:00:00+09:00">Jun 03</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-125/">[파이썬] &lt;백준 알고리즘&gt; 1261 번 &quot;알고스팟&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-02T00:00:00+09:00">Jun 02</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-122/">[월드프렌즈 ICT 봉사단] 02. 몽골은 초원만 있다?? NEVER!!</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2020-06-02T00:00:00+09:00">Jun 02</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-121/">[파이썬] &lt;백준 알고리즘&gt; 3055번 &quot;탈출&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-02T00:00:00+09:00">Jun 02</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-118/">[파이썬] &lt;백준 알고리즘&gt; 2636, 2638번 &quot;치즈&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-01T00:00:00+09:00">Jun 01</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="reviews/books">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-116/">&lt;사피엔스&gt; 16장. 자본주의의 교리 - 올바른 자본주의란?</a>
+          
+            <div class="index-meta">reviews/books</div>
+          
+        </div>
+        <time datetime="2020-06-01T00:00:00+09:00">Jun 01</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-114/">[파이썬] &lt;백준 알고리즘&gt; 2631번 &quot;줄세우기&quot; (LIS 알고리즘)</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-01T00:00:00+09:00">Jun 01</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-113/">[파이썬] &lt;백준 알고리즘&gt; 2589번 &quot;보물섬&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-01T00:00:00+09:00">Jun 01</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-112/">[파이썬] &lt;백준 알고리즘&gt; 2493번 &quot;탑&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-06-01T00:00:00+09:00">Jun 01</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-111/">[파이썬] &lt;백준 알고리즘&gt; 2225번 &quot;합분해&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-05-31T00:00:00+09:00">May 31</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-110/">[파이썬] &lt;백준 알고리즘&gt; 1963번 &quot;소수 경로&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-05-31T00:00:00+09:00">May 31</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-109/">[파이썬] &lt;백준 알고리즘&gt; 1916 번 &quot;최소비용 구하기&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-05-31T00:00:00+09:00">May 31</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-108/">&lt;백준 알고리즘&gt; 1107번 &quot;리모컨&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-05-30T00:00:00+09:00">May 30</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-107/">&lt;백준 알고리즘&gt; 1699번 &quot; 제곱수의 합&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-05-29T00:00:00+09:00">May 29</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-106/">&lt;백준 알고리즘&gt; 1654번 &quot;랜선 자르기&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-05-28T00:00:00+09:00">May 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-105/">&lt;백준알고리즘&gt; 1406번 &quot;에디터&quot; 파이썬</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-05-28T00:00:00+09:00">May 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-104/">Keep Blitz and be Simple (from. 유석환 회장님)</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2020-05-25T00:00:00+09:00">May 25</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="reviews/books">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-103/">&lt;사피엔스&gt; 12장. 종교의 법칙</a>
+          
+            <div class="index-meta">reviews/books</div>
+          
+        </div>
+        <time datetime="2020-05-24T00:00:00+09:00">May 24</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-101/">&lt;알고리즘&gt; 파이썬 math 모듈</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-05-19T00:00:00+09:00">May 19</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-100/">&lt;백준 알고리즘&gt; 1373번 &quot;2진수 8진수&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-05-09T00:00:00+09:00">May 09</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-99/">&lt;2018 카카오&gt; &quot;파일명 정렬&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-05-08T00:00:00+09:00">May 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-98/">&lt;2018 카카오&gt; &quot;추석 트래픽&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-05-08T00:00:00+09:00">May 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-97/">&lt;2018 카카오&gt; &quot;방금그곡&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-05-07T00:00:00+09:00">May 07</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-96/">&lt;2018 카카오 &gt; &quot;n진수 게임&quot; (진법 변환)</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-05-07T00:00:00+09:00">May 07</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-95/">&lt;SWEA알고리즘&gt; 4012번 &quot;요리사&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-29T00:00:00+09:00">Apr 29</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-94/">&lt;SWEA알고리즘&gt; 4008번 &quot;숫자 만들기&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-28T00:00:00+09:00">Apr 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-93/">&lt;SWEA알고리즘&gt; 2477번 &quot;차량정비소&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-26T00:00:00+09:00">Apr 26</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-92/">&lt;SWEA알고리즘&gt; 4864번 &quot;특이한 자석&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-24T00:00:00+09:00">Apr 24</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-91/">&lt;백준 알고리즘&gt; 10820번 &quot;문자열 분석&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-23T00:00:00+09:00">Apr 23</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-90/">&lt;백준 알고리즘&gt; 삼성기출 16234번 &quot;인구 이동&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-21T00:00:00+09:00">Apr 21</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-89/">&lt;백준 알고리즘&gt; 7576번 &quot;토마토&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-17T00:00:00+09:00">Apr 17</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-88/">&lt;백준 알고리즘&gt; 2178번 &quot;미로 탐색&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-17T00:00:00+09:00">Apr 17</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-87/">&lt;백준 알고리즘&gt; 11727번 &quot;연결 요소의 개수&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-16T00:00:00+09:00">Apr 16</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-86/">&lt;백준 알고리즘&gt; 14502번 &quot;연구소&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-16T00:00:00+09:00">Apr 16</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-85/">&lt;programmers 알고리즘&gt; &quot;숫자 야구&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-15T00:00:00+09:00">Apr 15</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-84/">&lt;programmers 알고리즘&gt; &quot;타겟 넘버&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-15T00:00:00+09:00">Apr 15</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-83/">&lt;programmers 알고리즘&gt; &quot;N으로 표현&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-15T00:00:00+09:00">Apr 15</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-82/">&lt;백준 알고리즘&gt; 10844번 &quot;쉬운 계단 수&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-08T00:00:00+09:00">Apr 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-80/">&lt;SWEA알고리즘&gt; 4880번 &quot;토너먼트 카드게임&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-07T00:00:00+09:00">Apr 07</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-79/">&lt;SWEA알고리즘&gt; 4881번 &quot;배열 최소 합&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-07T00:00:00+09:00">Apr 07</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-78/">&lt;백준 알고리즘&gt; 15997번 &quot;승부 예측&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-07T00:00:00+09:00">Apr 07</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-77/">&lt;SWEA알고리즘&gt; 4875번 &quot;미로&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-06T00:00:00+09:00">Apr 06</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-76/">&lt;SWEA알고리즘&gt; 1949번 &quot;등산로 조성&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-06T00:00:00+09:00">Apr 06</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-75/">&lt;백준 알고리즘&gt; 15953번 &quot;상금 헌터&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-05T00:00:00+09:00">Apr 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-74/">&lt;SWEA알고리즘&gt; 4874번 &quot;Forth&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-05T00:00:00+09:00">Apr 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-73/">&lt;SWEA알고리즘&gt; 4873번 &quot;반복문자 지우기&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-05T00:00:00+09:00">Apr 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-72/">&lt;SWEA알고리즘&gt; 4871번 &quot;그래프 경로&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-05T00:00:00+09:00">Apr 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-71/">&lt;SWEA알고리즘&gt; 4866번 &quot;괄호검사 &quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-05T00:00:00+09:00">Apr 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-70/">&lt;SWEA알고리즘&gt; 4869번 &quot;종이붙이기&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-05T00:00:00+09:00">Apr 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-69/">&lt;SWEA알고리즘&gt; 4865번 &quot;글자수&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-02T00:00:00+09:00">Apr 02</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-68/">&lt;SWEA알고리즘&gt; 4861번 &quot;회문&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-02T00:00:00+09:00">Apr 02</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-67/">&lt;SWEA알고리즘&gt; 4864번 &quot;문자열 비교&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-02T00:00:00+09:00">Apr 02</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-66/">&lt;SWEA알고리즘&gt; 4843번 &quot;특별한 정렬&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-02T00:00:00+09:00">Apr 02</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-65/">&lt;SWEA알고리즘&gt; 4839번 &quot;이진 탐색&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-02T00:00:00+09:00">Apr 02</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-64/">&lt;SWEA알고리즘&gt; 4836 &quot;색칠하기&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-04-02T00:00:00+09:00">Apr 02</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-63/">&lt;SWEA알고리즘&gt; 4828번 &quot;min max&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-03-31T00:00:00+09:00">Mar 31</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-62/">&lt;SWEA알고리즘&gt; 4831번 &quot;전기 버스 &quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-03-31T00:00:00+09:00">Mar 31</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-61/">&lt;SWEA알고리즘&gt; 4834번 &quot;숫자 카드&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-03-31T00:00:00+09:00">Mar 31</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-60/">&lt;SWEA 알고리즘&gt; 4835번 &quot;구간합 구하기&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-03-31T00:00:00+09:00">Mar 31</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-59/">&lt;알고리즘&gt; 2200번 &quot;계산기 &quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-03-28T00:00:00+09:00">Mar 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-58/">내 삶의 원동력은 목표</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2020-03-25T00:00:00+09:00">Mar 25</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-57/">[LG 글로벌챌린저 25기] 인공지능에도 편견이 있다고?</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2020-03-25T00:00:00+09:00">Mar 25</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-56/">[독일 담슈타트 교환학생] 2020/03/23 &#39;코로나&#39; VS &#39;나&#39; = 310만원?</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2020-03-24T00:00:00+09:00">Mar 24</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-55/">[독일 담슈타트 교환학생] 19/03/2020 이렇게 독일 유학은 끝? (feat. 코로나)</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2020-03-22T00:00:00+09:00">Mar 22</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-53/">02.23 인천-프랑크푸르트 LOT 바르샤바 경유하기 [3시간 바르샤바 시내 투어]</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2020-03-22T00:00:00+09:00">Mar 22</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-52/">03.01 아이슬란드 여행 끝 &amp; 담슈타트 교환학생 시작</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2020-03-21T00:00:00+09:00">Mar 21</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-54/">&lt;알고리즘&gt; 1138번 &quot;한 줄로 서기&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2020-03-19T00:00:00+09:00">Mar 19</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-50/">方向</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2020-03-18T00:00:00+09:00">Mar 18</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-49/">[독일 담슈타트 교환학생] 17/03/2020 코로나와 함께 찾아온 위기</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2020-03-18T00:00:00+09:00">Mar 18</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-48/">[독일 담슈타트 교환학생] 방향성을 잡자</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2020-03-06T00:00:00+09:00">Mar 06</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/languages">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-47/">[Deutsch Lernen][독일어 공부] 독어의 꽃! 화법조동사 정리</a>
+          
+            <div class="index-meta">daily/languages</div>
+          
+        </div>
+        <time datetime="2020-01-12T00:00:00+09:00">Jan 12</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2020" data-categories="daily/languages">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-46/">[Deutsch Lernen][독일어 공부] 너무나 중요한 독일어 정관사 정리</a>
+          
+            <div class="index-meta">daily/languages</div>
+          
+        </div>
+        <time datetime="2020-01-09T00:00:00+09:00">Jan 09</time>
+      </li>
+    
+      
+      
+        <li class="index-year" data-year="2019">2019</li>
+        
+      
+      <li class="index-post" data-year="2019" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-44/">19.11.06 Haben Sie einen guten Tag! !! [행복한 하루]</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2019-11-07T00:00:00+09:00">Nov 07</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-43/">[LG 글로벌챌린저] 끝나지 않은 LG 글로벌챌린저, 그리고 시상식</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2019-11-01T00:00:00+09:00">Nov 01</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-41/">[LG 글로벌챌린저] LG글챌 25기 합격띠!!</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2019-07-17T00:00:00+09:00">Jul 17</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-40/">[월드프렌즈 ICT 봉사단] 01. 센베노 몽골</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2019-07-16T00:00:00+09:00">Jul 16</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-39/">&lt;알고리즘&gt; 2875번 &quot;대회 or 인턴&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2019-06-28T00:00:00+09:00">Jun 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-38/">&lt;알고리즘&gt; 1120번 &quot;문자열&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2019-06-28T00:00:00+09:00">Jun 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-37/">&lt;알고리즘&gt; 2217번 &quot;로프&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2019-06-26T00:00:00+09:00">Jun 26</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-36/">&lt;알고리즘&gt; 5585번 &quot;거스름돈&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2019-06-26T00:00:00+09:00">Jun 26</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-35/">&lt;알고리즘&gt; 11047번 &quot;동전 0&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2019-06-24T00:00:00+09:00">Jun 24</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-34/">&lt;알고리즘&gt; 11399번 &quot;ATM&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2019-06-24T00:00:00+09:00">Jun 24</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="reviews/books">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-33/">세계사 편력 - 네루</a>
+          
+            <div class="index-meta">reviews/books</div>
+          
+        </div>
+        <time datetime="2019-06-08T00:00:00+09:00">Jun 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-32/">Be a Power Programmer</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2019-03-12T00:00:00+09:00">Mar 12</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-31/">[4차산업혁명 청년체험단] 목화씨를 찾아나선 &#39;미국&#39;으로의 여정(자포스편)</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2019-01-28T00:00:00+09:00">Jan 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-30/">[4차산업혁명 청년체험단] 목화씨를 찾아나서기 &#39;전&#39;의 여정 (사전교육)</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2019-01-24T00:00:00+09:00">Jan 24</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-29/">[4차산업혁명 청년체험단] 목화씨를 찾아나선 &#39;실리콘밸리&#39;로의 여정 !!</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2019-01-21T00:00:00+09:00">Jan 21</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2019" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-28/">[4차산업혁명 청년체험단] 목화씨를 찾아나선 &#39;CES&#39;로의 여정</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2019-01-21T00:00:00+09:00">Jan 21</time>
+      </li>
+    
+      
+      
+        <li class="index-year" data-year="2018">2018</li>
+        
+      
+      <li class="index-post" data-year="2018" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-27/">2018년 한 해를 마무리하며!</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2018-12-31T00:00:00+09:00">Dec 31</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-26/">[4차산업혁명 청년체험단] 1박2일 사전 교육 후기!!</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2018-12-23T00:00:00+09:00">Dec 23</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="reviews/music">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-25/">18.11.18 &lt;dlwlrma&gt; 아이유 서울 콘서트 후기!!</a>
+          
+            <div class="index-meta">reviews/music</div>
+          
+        </div>
+        <time datetime="2018-11-19T00:00:00+09:00">Nov 19</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="daily/experiences">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-24/">[4차산업혁명 청년체험단] 1차 사전교육 후기!</a>
+          
+            <div class="index-meta">daily/experiences</div>
+          
+        </div>
+        <time datetime="2018-10-12T00:00:00+09:00">Oct 12</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-21/">&lt;알고리즘&gt; &quot;가장 긴 팰린드롬 찾기&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2018-09-06T00:00:00+09:00">Sep 06</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-20/">&lt;태국여행&gt; 3.왕궁 = 번쩍거리는 멋있는 돌덩이들과 중국인들?</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2018-07-12T00:00:00+09:00">Jul 12</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-23/">&lt;알고리즘&gt; &quot;124 나라의 숫자&quot;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2018-07-11T00:00:00+09:00">Jul 11</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-18/">&lt;태국여행&gt; 2. 새벽에 보면 더 멋있다던 왓아룬아 안녕?ㅎ 체크인 시켜줘ㅎㅎㅎ</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2018-07-11T00:00:00+09:00">Jul 11</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-16/">&lt;모로코여행&gt; 6. 모로코에 한국을 알리다! ㅎㅎ</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2018-07-10T00:00:00+09:00">Jul 10</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-19/">&lt;자바&gt; String.substring() 메소드 사용법</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2018-07-09T00:00:00+09:00">Jul 09</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-15/">&lt;모로코여행&gt; 5. 첫 관광지, 왕궁 옛 터를 가보다.</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2018-07-09T00:00:00+09:00">Jul 09</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-17/">&lt;태국여행&gt; 1. 미성숙했던 나의 첫 해외여행! 싸와디캅 타일랜드!!</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2018-07-08T00:00:00+09:00">Jul 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-14/">&lt;모로코여행&gt; 4. 마라케쉬 구시가지, 너무 신나잖어~ 나는야 호갱!</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2018-07-08T00:00:00+09:00">Jul 08</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-13/">&lt;모로코 여행&gt; 3. 공부하자 공부!! 모로코 넘 이쁜 것</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2018-07-07T00:00:00+09:00">Jul 07</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-12/">&lt;모로코여행&gt; 2. 겨우겨우... 구시가지 입성!!!</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2018-07-06T00:00:00+09:00">Jul 06</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="daily/travel">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-11/">&lt;모로코여행&gt; 1. 미지의 땅, 아프리카에 발자국을 찍다!!</a>
+          
+            <div class="index-meta">daily/travel</div>
+          
+        </div>
+        <time datetime="2018-07-05T00:00:00+09:00">Jul 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-tistory-6/">&lt;자바&gt; 배열(Array)_(String)-3</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2018-07-04T00:00:00+09:00">Jul 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-221312049475/">&lt;알고리즘&gt; 2 x n 타일링</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2018-07-04T00:00:00+09:00">Jul 04</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-221310057292/">컴퓨터윤리 &lt;JAVA 코드 표절 체크기 구현&gt;</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2018-06-30T00:00:00+09:00">Jun 30</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="tech/infrastructure">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-221309371763/">뚜둥! CentOS Linux 7 첫 시작</a>
+          
+            <div class="index-meta">tech/infrastructure</div>
+          
+        </div>
+        <time datetime="2018-06-29T00:00:00+09:00">Jun 29</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-221309328142/">&lt;C언어&gt; memset함수 사용을 해보자~</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2018-06-29T00:00:00+09:00">Jun 29</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-221297690254/">new Scanner(Paths.get(&quot;clients.txt&quot;)를 사용해서 입력받기</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2018-06-13T00:00:00+09:00">Jun 13</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-221265691294/">CH01_자료구조와 알고리즘</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2018-05-01T00:00:00+09:00">May 01</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-221263168098/">안드로이드 강의 들으면서 시작하기</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2018-04-28T00:00:00+09:00">Apr 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-221263167135/">배열(Array)_(String)-3</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2018-04-28T00:00:00+09:00">Apr 28</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-221261544062/">배열(array) - 2</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2018-04-26T00:00:00+09:00">Apr 26</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2018" data-categories="tech/coding">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-221259041475/">배열(Array)</a>
+          
+            <div class="index-meta">tech/coding</div>
+          
+        </div>
+        <time datetime="2018-04-22T00:00:00+09:00">Apr 22</time>
+      </li>
+    
+      
+      
+        <li class="index-year" data-year="2017">2017</li>
+        
+      
+      <li class="index-post" data-year="2017" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-220990992473/">4월24일</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2017-04-24T00:00:00+09:00">Apr 24</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2017" data-categories="reviews/books">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-220990989712/">&lt;프랑켄슈타인&gt; 내가알던 프랑켄슈타인이아니야..</a>
+          
+            <div class="index-meta">reviews/books</div>
+          
+        </div>
+        <time datetime="2017-04-24T00:00:00+09:00">Apr 24</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2017" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-220990971989/">2017년 4월 24일</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2017-04-24T00:00:00+09:00">Apr 24</time>
+      </li>
+    
+      
+      
+        <li class="index-year" data-year="2012">2012</li>
+        
+      
+      <li class="index-post" data-year="2012" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-150035777/">2012년 2월 5일 오후 9시 37분에 저장한 글입니다.</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2012-02-05T00:00:00+09:00">Feb 05</time>
+      </li>
+    
+      
+      
+      <li class="index-post" data-year="2012" data-categories="daily">
+        <div>
+          <a class="index-title" href="/posts/legacy-naver-149452485/">파파정말 보고싶습니다.</a>
+          
+            <div class="index-meta">daily</div>
+          
+        </div>
+        <time datetime="2012-01-30T00:00:00+09:00">Jan 30</time>
+      </li>
+    
+  </ul>
+  <p id="index-empty" hidden>No matching posts.</p>
+</div></main>
+<script>
+(function () {
+  const root = document.getElementById('article-index');
+  if (!root) return;
+  const query = root.querySelector('#index-query');
+  const category = root.querySelector('#index-category');
+  const count = root.querySelector('#index-count');
+  const empty = root.querySelector('#index-empty');
+  const rows = Array.from(root.querySelectorAll('.index-post'));
+  const years = Array.from(root.querySelectorAll('.index-year'));
+  const categories = new Set();
+  rows.forEach(row => row.dataset.categories.split('|').filter(Boolean).forEach(item => categories.add(item)));
+  Array.from(categories).sort((a,b) => a.localeCompare(b)).forEach(item => {
+    const option = document.createElement('option'); option.value = item; option.textContent = item; category.appendChild(option);
+  });
+  function filter() {
+    const term = query.value.trim().toLocaleLowerCase();
+    const selected = category.value;
+    const visibleYears = new Set();
+    let visible = 0;
+    rows.forEach(row => {
+      const matches = (!selected || row.dataset.categories.split('|').includes(selected)) && (!term || (row.querySelector('.index-title').textContent + ' ' + row.dataset.categories).toLocaleLowerCase().includes(term));
+      row.hidden = !matches;
+      if (matches) { visible++; visibleYears.add(row.dataset.year); }
+    });
+    years.forEach(year => { year.hidden = !visibleYears.has(year.dataset.year); });
+    count.textContent = visible + ' of ' + rows.length + ' posts';
+    empty.hidden = visible !== 0;
+  }
+  query.addEventListener('input', filter);
+  category.addEventListener('change', filter);
+  root.querySelector('#index-controls').hidden = false;
+})();
+</script>
+
+    <footer class="site-footer"><span>© Hans H. Kim</span><a href="https://github.com/hhhyunwoo">GitHub</a><a href="https://www.linkedin.com/in/hyunwoo-hans-kim/">LinkedIn</a></footer>
+</body>
+</html>
