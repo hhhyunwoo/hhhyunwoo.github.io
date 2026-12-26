@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[K8S] 5.4.0-132 커널의 epoll 버그로 인한 etcd leader election 이슈"
+description: "Kubernetes 운영 클러스터에서 반복된 EtcdNoLeader 경고와 API Server 지연을 조사한 기록입니다. etcd 로그와 노드 상태를 통해 원인을 좁혀간 과정을 정리했습니다."
 date: 2023-05-17
 categories:
   - tech/kubernetes

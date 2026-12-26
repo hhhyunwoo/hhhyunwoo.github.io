@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[K8S] 같은 노드의 CoreDNS 로의 응답이 없는 이슈 (dns resolution failed)"
+description: "같은 Kubernetes 노드의 파드에서 CoreDNS 질의가 간헐적으로 실패한 사례입니다. ARP 응답을 확인한 뒤 CoreDNS 배치와 dns-autoscaler를 조정한 과정을 기록했습니다."
 date: 2023-05-11
 categories:
   - tech/kubernetes
@@ -119,4 +120,4 @@ dns-autoscaler.yml
 
 
 ## Reference
-- 팀원분께서 트러블슈팅해주신 내용을 바탕으로 정리한 글입니다. 
+- 팀원분께서 트러블슈팅해주신 내용을 바탕으로 정리한 글입니다.

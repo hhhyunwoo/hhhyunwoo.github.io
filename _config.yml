@@ -30,6 +30,11 @@ description: >- # used by seo meta and the atom feed
 # fill in the protocol & hostname for your site, e.g., 'https://username.github.io'
 url: "https://hhhyunwoo.github.io"
 
+# Used by jekyll-seo-tag for the author of every post.
+author:
+  name: Hans H. Kim
+  url: https://hhhyunwoo.github.io/
+
 github:
   username: hhhyunwoo # change to your github username
 
@@ -41,11 +46,14 @@ social:
   links:
     # The first element serves as the copyright owner's link
     - https://github.com/hhhyunwoo # change to your github homepage
+    - https://www.linkedin.com/in/hyunwoo-hans-kim/
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username
 
-google_site_verification: google_meta_tag_verification # change to your verification string
+# The theme's sample values are not real verification or social accounts.
+twitter: false
+google_site_verification: false
 
 # ↑ --------------------------
 

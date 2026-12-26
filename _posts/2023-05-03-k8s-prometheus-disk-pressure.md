@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[K8S] Prometheus 의 Disk Pressure 현상"
+description: "Kubernetes에서 Prometheus 파드가 실행 중인 노드에 DiskPressure가 발생한 사례를 정리했습니다. 파드 배치와 영구 볼륨 사용량을 점검한 과정을 담았습니다."
 date: 2023-05-03
 categories:
   - tech/kubernetes

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[Infiniband] NCCL WARN Call to ibv_reg_mr failed 이슈 해결"
+description: "InfiniBand 기반 다중 노드 분산 학습에서 발생한 NCCL ibv_reg_mr 오류를 다룹니다. Linux와 컨테이너의 memory lock 제한을 확인하고 조정하는 방법을 정리했습니다."
 date: 2023-05-18
 categories:
   - tech/kubernetes

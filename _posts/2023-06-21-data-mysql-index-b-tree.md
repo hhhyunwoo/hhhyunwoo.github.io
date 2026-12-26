@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[Data Structure] MySQL Index 자료구조 B-tree"
+description: "MySQL 인덱스에서 B-tree와 B+tree를 사용하는 이유를 정리했습니다. 해시 테이블 및 이진 트리와 비교해 탐색과 범위 조회의 특징을 설명합니다."
 date: 2023-06-21
 categories:
   - tech/database

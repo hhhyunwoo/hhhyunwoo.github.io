@@ -11,7 +11,7 @@ layout: default
 
     <div class="post pl-1 pr-1 pl-sm-2 pr-sm-2 pl-md-4 pr-md-4">
 
-      <h1 data-toc-skip>{{ page.title | escape }}</h1>
+      <h1 data-toc-skip lang="{{ page.lang | default: site.lang }}">{{ page.title | escape }}</h1>
 
       <div class="post-meta text-muted d-flex flex-column">
         <!-- Published date and author -->
@@ -47,7 +47,7 @@ layout: default
 
       </div> <!-- .post-meta -->
 
-      <div class="post-content">
+      <div class="post-content" lang="{{ page.lang | default: site.lang }}">
 
         {% if page.image.src %}
           <img src="{{ page.image.src }}"

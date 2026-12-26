@@ -4,7 +4,7 @@ title: Home
 description: "Hans H. Kim is a Machine Learning Engineer in Canada. Explore his career in MLOps and software engineering and his experience finding a Canadian tech job from Korea."
 ---
 <main class="page home">
-<section class="intro"><div><h1>Hi, I'm Hans.</h1><p class="lead">Machine Learning Engineer based in Vancouver, Canada.</p><p>I build machine learning systems and infrastructure to bring AI into production.</p><div class="contact"><a href="mailto:hyunwoo.h.kim@gmail.com">Email</a><a href="https://github.com/hhhyunwoo">GitHub</a><a href="https://www.linkedin.com/in/hyunwoo-hans-kim/">LinkedIn</a><a href="https://bit.ly/3DOJRqp">Portfolio</a></div></div><img src="{{ '/assets/img/newyork_hw.jpeg' | relative_url }}" alt="Hans Kim" class="portrait"></section>
+<section class="intro"><div><h1>Hi, I'm Hans.</h1><p class="lead">Machine Learning Engineer based in Vancouver, Canada.</p><p>I build machine learning systems and infrastructure to bring AI into production.</p><div class="contact"><button type="button" id="copy-email" title="Copy email address">Email</button><a href="https://github.com/hhhyunwoo">GitHub</a><a href="https://www.linkedin.com/in/hyunwoo-hans-kim/">LinkedIn</a><a href="https://bit.ly/3DOJRqp">Portfolio</a></div><span id="email-status" class="sr-only" role="status" aria-live="polite"></span></div><img src="{{ '/assets/img/newyork_hw.jpeg' | relative_url }}" alt="Hans Kim" class="portrait"></section>
 <!-- About Me Section -->
   <div class="section-card">
     <h2 class="section-title">
@@ -35,13 +35,9 @@ description: "Hans H. Kim is a Machine Learning Engineer in Canada. Explore his 
       </div>
       <div class="job-description">
         <ul>
-          <li>Built end-to-end MLOps pipelines to streamline data, training, evaluation, and deployment on Kubeflow</li>
-          <li>Supported NLP models (multi-intent, retrieval, NER) to improve the Workday search experience</li>
-          <li>Developing and operating large-scale machine learning systems for Workday Search and AI-powered assistants, with a focus on search relevance, intent recognition, LLM-powered agent integration, and end-to-end MLOps.</li>
-          <li>Conducted model tuning and troubleshooting for the production retrieval system responsible for intent recognition across 99% of Workday Search traffic. Trained and evaluated retrieval models using updated datasets and ML pipelines, with the goal of maintaining or improving existing production model performance. The system handles 3.5M+ daily requests.</li>
-          <li>Built and enhanced end-to-end MLOps pipelines on Kubeflow, covering data preparation, model training, evaluation, and deployment for NLP models, including multi-intent classification, multilingual classification, retrieval and reranking, and Named Entity Recognition (NER).</li>
-          <li>Contributed to the development of Search Insights, a search analytics solution that enables enterprise administrators to understand how users interact with Workday Search within their tenants. Leveraged ML-based intent classification and data de-identification through an AWS-based data processing platform utilizing CloudFormation, Step Functions, Glue, Redshift, and Athena.</li>
-          <li>Worked on the migration of customer search data de-identification pipelines from Kubeflow-based batch workflows to an AWS-based data platform leveraging Apache Spark. The migration aimed to address existing throughput limitations, incomplete data processing, and dependencies on Kubeflow infrastructure, supporting the use of de-identified search data for downstream model development, including Named Entity Recognition (NER) and intent classification.</li>
+          <li>Built Kubeflow MLOps pipelines for Workday Search NLP models</li>
+          <li>Improved production retrieval, reranking, and intent recognition systems</li>
+          <li>Developed search analytics and de-identified data pipelines using AWS and Spark</li>
         </ul>
       </div>
     </div>
@@ -173,4 +169,21 @@ description: "Hans H. Kim is a Machine Learning Engineer in Canada. Explore his 
     </div>
   </div>
 
+  <div class="section-card">
+    <h2 class="section-title">Featured writing</h2>
+    <p><a href="{{ '/posts/해외취업회고/' | relative_url }}" lang="ko">한국에서 캐나다 개발자 잡 오퍼를 받기까지</a> — My experience with resumes, networking, and interviews before moving to Canada.</p>
+    <p><a href="{{ '/book/' | relative_url }}" lang="ko">캐나다 워홀, 출국 전에 취업했습니다</a> — An ebook about the same career journey.</p>
+  </div>
+
 </main>
+<script>
+document.getElementById('copy-email').addEventListener('click', async function () {
+  const status = document.getElementById('email-status');
+  try {
+    await navigator.clipboard.writeText('hyunwoo.h.kim@gmail.com');
+    status.textContent = 'Email address copied to clipboard.';
+  } catch (error) {
+    status.textContent = 'Email address could not be copied.';
+  }
+});
+</script>
