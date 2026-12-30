@@ -1,0 +1,30 @@
+/* Shared navigation on legacy Chirpy pages. */
+#sidebar { display: none !important; }
+#topbar-wrapper { left: 0 !important; right: 0 !important; padding-right: 0 !important; height: 4.5rem; background: #fff; }
+#topbar { width: 100%; max-width: 1240px; flex: 0 1 1240px; padding: 0 24px; gap: 14px; }
+#topbar .site-header { display: flex; align-items: center; justify-content: space-between; flex: 1 1 auto; min-width: 0; gap: 22px; }
+#topbar .wordmark { font-size: 1.06rem; font-weight: 700; white-space: nowrap; color: #242b33; }
+#topbar .site-header nav { display: flex; align-items: center; gap: 26px; }
+#topbar .site-header nav a { font-size: .96rem; color: #67717e; white-space: nowrap; padding: 4px 0; border-bottom: 2px solid transparent; }
+#topbar .site-header nav a[aria-current="page"] { color: #20272e; font-weight: 650; border-color: #286aa6; }
+#topbar .site-header a:hover { text-decoration: underline; }
+#main-wrapper { margin-left: 0 !important; padding-top: 4.5rem !important; background: #fff; }
+#main { max-width: 1160px; margin: 0 auto !important; padding: 1rem 1.5rem !important; box-shadow: none; border-radius: 0; }
+#main > .row { padding-left: 0 !important; justify-content: center; }
+#main > div.row:first-child > div:nth-child(1), #main > div.row:first-child > div:nth-child(2) { margin-top: 0 !important; }
+#panel-wrapper { margin-left: 0 !important; }
+#post-wrapper + #panel-wrapper .access { display: none; }
+#post-wrapper + #panel-wrapper #toc-wrapper { top: 5.5rem; }
+@media (min-width: 1200px) {
+  #post-wrapper { max-width: 75% !important; }
+}
+#topbar #blog-language { margin: 0 !important; }
+@media (max-width: 768px) {
+  #topbar-wrapper { height: 6rem; }
+  #main-wrapper { padding-top: 6rem !important; }
+  #topbar { flex-wrap: wrap; align-content: center; gap: 4px 12px; padding: 6px 20px; }
+  #topbar .site-header { flex: 1 0 100%; gap: 12px; }
+  #topbar .site-header nav { gap: 16px; }
+  #topbar .site-header nav a { font-size: .9rem; }
+  #main { padding: .8rem !important; }
+}
